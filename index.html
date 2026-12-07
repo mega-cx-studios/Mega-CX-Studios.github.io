@@ -1,0 +1,531 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t === "dark" || (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.classList.add("dark-mode");
+      }
+      if (localStorage.getItem("language") === "English") {
+        document.documentElement.lang = "en";
+      }
+    })();
+  </script>
+  <script>
+    // Loader safety net: if DOMContentLoaded never fires (hung resource), hide it anyway
+    setTimeout(function () {
+      var l = document.querySelector(".loader");
+      if (l && l.className.indexOf("hidden") === -1) l.className += " hidden";
+    }, 2000);
+  </script>
+  <meta id="theme-color-meta" name="theme-color" content="cccccc" data-light-color="#ffd3d3">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <link rel="canonical" href="https://juanhda-cx.github.io/">
+  <!-- Schema local (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://juanhda-cx.github.io/#business",
+          "name": "Mega CX Studios",
+          "alternateName": "JUANHDA CX",
+          "url": "https://juanhda-cx.github.io/",
+          "logo": "https://juanhda-cx.github.io/icons/favicon_home.png",
+          "image": "https://juanhda-cx.github.io/src/mega_v4_notCX.webp",
+          "description": "Mega CX Studios crea visualización arquitectónica, visualización de producto 3D, modelado 3D, animación y recorridos virtuales 360 para estudios de arquitectura, constructoras, inmobiliarias y marcas.",
+          "telephone": "+57 322 4100616",
+          "email": "juan153v0@outlook.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Chinavita",
+            "addressRegion": "Boyacá",
+            "addressCountry": "CO"
+          },
+          "areaServed": [
+            { "@type": "City", "name": "Bogotá" },
+            { "@type": "AdministrativeArea", "name": "Boyacá" },
+            { "@type": "Country", "name": "Colombia" },
+            { "@type": "Place", "name": "América Latina" },
+            { "@type": "Place", "name": "Sudamérica" }
+          ],
+          "knowsLanguage": ["es", "en"],
+          "serviceType": [
+            "Visualización arquitectónica",
+            "Renders 3D",
+            "Visualización de producto 3D",
+            "Modelado 3D",
+            "Animación 3D",
+            "Recorridos virtuales 360",
+            "Diseño web",
+            "Edición de video"
+          ],
+          "founder": {
+            "@type": "Person",
+            "name": "Juan David Tovar Muñoz",
+            "alternateName": "JUANHDA CX",
+            "jobTitle": "3D Artist and Visualizer"
+          },
+          "sameAs": [
+            "https://megacx.artstation.com/",
+            "https://www.behance.net/juanhda-cx",
+            "https://www.linkedin.com/in/juan-david-tovar-munoz-3d/",
+            "https://www.linkedin.com/company/mega-cx-studios/",
+            "https://dribbble.com/MegaCX",
+            "https://www.instagram.com/mega.cx/",
+            "https://github.com/JUANHDA-CX"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://juanhda-cx.github.io/#website",
+          "url": "https://juanhda-cx.github.io/",
+          "name": "Mega CX Studios",
+          "inLanguage": ["es", "en"],
+          "publisher": { "@id": "https://juanhda-cx.github.io/#business" }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://juanhda-cx.github.io/#webpage",
+          "url": "https://juanhda-cx.github.io/",
+          "name": "Servicios 3D de modelado, Render, Visualización Arquitectónica, Tours 360 VR | Mega CX Studios - Inicio",
+          "isPartOf": { "@id": "https://juanhda-cx.github.io/#website" },
+          "about": { "@id": "https://juanhda-cx.github.io/#business" },
+          "inLanguage": "es"
+        }
+      ]
+    }
+  </script>
+  <meta name="description"
+    content="Mega CX Studios: diseño web, modelado 3D, edición de video y fotografía profesional. ¡Bienvenido!" />
+  <meta name="keywords"
+    content="Edición de Video, Edición de Fotos, Juegos, Películas, Diseño, Modelado 3D, Web, Programas, Software" />
+  <!-- Metaetiquetas - Open Graph -->
+  <meta property="og:title" content="Servicios 3D de modelado, Render, Visualización Arquitectónica, Tours 360 VR | Mega CX Studios - Inicio" />
+  <meta property="og:description"
+    content="Mega CX Studios, servicios de diseño web, modelado 3D, edición de video y más. ¡Bienvenido!" />
+  <meta property="og:image" content="https://juanhda-cx.github.io/src/mega_v4_notCX.webp" />
+  <meta property="og:url" content="https://juanhda-cx.github.io/" />
+  <meta name="author" content="Mega CX" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios 3D de modelado, Render, Visualización Arquitectónica, Tours 360 VR | Mega CX Studios - Inicio</title>
+  <link rel="stylesheet" type="text/css" media="screen" href="styles.css?v=1.0" />
+  <link rel="stylesheet" type="text/css" media="screen" href="index.css?v=1.0" />
+  <link rel="icon" href="icons/favicon_home.png" type="image/png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://kit.fontawesome.com" crossorigin>
+  <script src="https://kit.fontawesome.com/ae03bf6f9c.js" crossorigin="anonymous" defer></script>
+  <script src="main.js?v=1.0" defer></script>
+  <!--GSAP-->
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/SplitText.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/TextPlugin.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/ScrollSmoother.min.js" defer></script>
+  <script src="anim.js" defer></script>
+  <!--RIVE-->
+  <script src="https://cdn.jsdelivr.net/npm/@rive-app/canvas/rive.min.js" defer></script>
+
+  <!--Texto dinamico-->
+  <script>
+    document.addEventListener("DOMContentLoaded", (event) => {
+      var words_es = [
+        "▾DISEÑO▾",
+        "▾ASESORÍA▾",
+        "▾MODELADO 3D▾",
+        "▾DESARROLLO▾",
+        "▾EDICIÓN▾",
+        "▾MONTAJE▾",
+        "▾VIDEOJUEGOS▾",
+        "▾PROGRAMAS▾",
+      ];
+      var words_en = [
+        "▾DESIGN▾",
+        "▾ADVISORY▾",
+        "▾3D MODELING▾",
+        "▾DEVELOPMENT▾",
+        "▾EDITING▾",
+        "▾ASSEMBLY▾",
+        "▾VIDEOGAMES▾",
+        "▾SOFTWARE▾",
+      ];
+
+      function getListByLanguage() {
+        // Obtener el idioma inicial (guardado o detectado del navegador)
+        var language = window.detectInitialLanguage();
+
+        // Si el idioma es Spanish, use la lista de palabras en español
+        if (language === "Spanish") {
+          return words_es;
+        }
+        // Si no, use la lista en inglés
+        return words_en;
+      }
+
+
+      var words = getListByLanguage(); // Inicialmente en español
+      //console.log("list words: " + words);
+      var startIndex = Math.floor(Math.random() * words.length);
+      var i = startIndex;
+      var intervalId;
+      var tittleOne = document.querySelector(".tittle-one");
+
+      // Primera carga con un titulo aleatorio en .tittle-one
+      tittleOne.textContent = words[i];
+
+      function startInterval() {
+        intervalId = setInterval(function () {
+          words = getListByLanguage();
+
+          // Actualizar la lista en vivo
+          tittleOne.textContent = words[i];
+          i++;
+          if (i == words.length) {
+            i = 0;
+          }
+        }, 2000);
+      }
+
+      startInterval();
+    });
+
+  </script>
+
+  <!--Hexe Expand Menu-->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const hexeBG = document.querySelector("#hexeBG");
+      const flex = document.querySelector("#flex");
+      const siteIconsList = document.querySelectorAll(".siteicons");
+
+      let isShadowVisible = false; // Variable para rastrear si la sombra está visible
+
+      hexeBG.addEventListener("click", () => {
+        flex.classList.toggle("expand");
+
+        // Cambia la opacidad de la sombra con una transición
+        if (isShadowVisible) {
+          siteIconsList.forEach((siteIcon) => {
+            siteIcon.style.boxShadow = "none"; // Quita la sombra
+            siteIcon.style.transition = "box-shadow 0.5s ease"; // Agrega una transición
+          });
+        } else {
+          siteIconsList.forEach((siteIcon) => {
+            siteIcon.style.boxShadow = "5px 5px 15px #00000020"; // Aplica la sombra
+            siteIcon.style.transition = "box-shadow 0.5s ease"; // Agrega una transición
+          });
+        }
+
+        isShadowVisible = !isShadowVisible; // Cambia el estado de la sombra
+      });
+    });
+
+  </script>
+  <!-- Seasonal effects (0 = off, 1 = Halloween, 2 = Christmas): see effects.js -->
+  <script src="effects.js" defer></script>
+
+</head>
+
+<body class="palette_one">
+  <script>
+    // Anti-FOUC: copia el tema al body antes del primer paint (body.dark-mode)
+    if (document.documentElement.classList.contains("dark-mode")) {
+      document.body.classList.add("dark-mode");
+    }
+  </script>
+  <!--Menu Desktop-->
+  <div class="Nav-Container HomeGnavDesktop">
+    <div class="Nav-Component frontdrop">
+      <nav class="Nav-PrimaryH">
+        <ul>
+          <li>
+            <a href="index.html" class="audioclick">
+              <i class="fa-solid fa-house"></i>
+              <span class="menu-spanish">Inicio</span>
+              <span class="menu-english">Home</span>
+            </a>
+          </li>
+          <li>
+            <a href="services.html" class="audioclick">
+              <i class="fa-solid fa-user-gear"></i>
+              <span class="menu-spanish">Servicios</span>
+              <span class="menu-english">Services</span>
+            </a>
+          </li>
+          <li>
+            <a href="gallery.html" class="audioclick">
+              <i class="fa-solid fa-images"></i>
+              <span class="menu-spanish">Galería</span>
+              <span class="menu-english">Gallery</span>
+            </a>
+          </li>
+          <li>
+            <a href="contact.html" class="audioclick">
+              <i class="fa-solid fa-envelope-open-text"></i>
+              <span class="menu-spanish">Contacto</span>
+              <span class="menu-english">Contact</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <div id="emergent">
+        <div id="hexeBG" class="audioclick">
+          <a><i class="fa-solid fa-share-nodes"></i></a>
+        </div>
+        <div id="flex">
+          <div id="site1" class="siteicons">
+            <a><i class="fa-solid fa-xmark"></i></a>
+          </div>
+          <!--Float Menu-->
+          <div id="site2" class="siteicons">
+            <a target="_blank" rel="noopener" class="audioclick" href="https://twitter.com/Mega_CX" title="X-Twitter">
+              <i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+          <div id="site3" class="siteicons">
+            <a target="_blank" rel="noopener" class="audioclick" href="https://www.behance.net/mega_cx" title="Behance">
+              <i class="fa-brands fa-behance"></i></a>
+          </div>
+          <div id="site4" class="siteicons">
+            <a target="_blank" rel="noopener" class="audioclick" href="https://www.deviantart.com/juanhda"
+              title="DeviantArt">
+              <i class="fa-brands fa-deviantart"></i></a>
+          </div>
+          <div id="site5" class="siteicons">
+            <a target="_blank" rel="noopener" class="audioclick" href="https://dribbble.com/MegaCX/shots"
+              title="dribble">
+              <i class="fa-brands fa-dribbble"></i></a>
+          </div>
+          <div id="site6" class="siteicons">
+            <a target="_blank" rel="noopener" class="audioclick" href="https://megacx.artstation.com/"
+              title="ArtStation">
+              <i class="fa-brands fa-artstation"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="scroll"></div>
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+
+      <header>
+
+        <!--Parallax container-->
+
+        <div class="banner-container-GSAP">
+
+          <div class="parallax-bg-GSAP far"></div>
+          <div class="parallax-bg-GSAP mid"></div>
+          <div class="parallax-bg-GSAP close"></div>
+
+          <div class="banner-tittle-content-GSAP">
+            <img class="logocx" src="src/mega_v4_notCX.webp" alt="logo" />
+            <article id="art0">
+              <span>MEGA CX STUDIOS</span>
+            </article>
+
+            <div id="art1">
+              <h2 class="spanish">Un estudio de visualización 3D</h2>
+              <h2 class="english">A 3D visualization studio</h2>
+            </div>
+            <!--Texto dinamico-->
+            <div class="tittle-one">
+              ♦ 読み込み中 ♦
+            </div>
+
+
+          </div>
+        </div>
+
+        <!--Menu Mobile-->
+        <div class=" Nav-Container HomeGnavMobile">
+          <div class="Nav-Component">
+            <nav id="Nav_secondary">
+              <ul>
+                <li class="buzz">
+                  <a href="index.html" class="audioclick buzz">
+                    <i class="fa-solid fa-house"></i>
+                    <span class="menu-spanish">Inicio</span>
+                    <span class="menu-english">Home</span>
+                  </a>
+                </li>
+                <li class="buzz">
+                  <a href="services.html" class="audioclick buzz">
+                    <i class="fa-solid fa-user-gear"></i>
+                    <span class="menu-spanish">Servicios</span>
+                    <span class="menu-english">Services</span>
+                  </a>
+                </li>
+                <li class="buzz">
+                  <a href="gallery.html" class="audioclick buzz">
+                    <i class="fa-solid fa-images"></i>
+                    <span class="menu-spanish">Galería</span>
+                    <span class="menu-english">Gallery</span>
+                  </a>
+                </li>
+                <li class="buzz">
+                  <a href="contact.html" class="audioclick buzz">
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                    <span class="menu-spanish">Contacto</span>
+                    <span class="menu-english">Contact</span>
+                  </a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </header>
+
+      <main>
+
+
+
+
+
+        <div id="blockArt02">
+          <canvas id="CanvasPerson" data-speed="1" data-lag="0"></canvas>
+
+          <article id="art2">
+            <h1 class="spanish"><span>私 Mi historia</span></h1>
+            <p class="spanish">
+              Me llamo JUAN. Soy una persona responsable, curiosa y dedicada, que encuentra en cada proyecto una
+              oportunidad para crecer y aprender. Desde mi adolescencia descubrí, sin darme cuenta, que la informática
+              era mi camino natural. No tuve una infancia especialmente memorable, pero la curiosidad y las ganas de
+              aprender se convirtieron en mi motor, llevándome a aprender todo lo que sé.
+              <br><br>
+              Siempre me ha atraído la tecnología como puerta al mundo, paso gran parte de mi tiempo explorando y
+              aprendiendo nuevas formas de crear. El 3D llegó a mí como una mezcla perfecta entre técnica y arte, y
+              aunque nunca me consideré un artista, he aprendido a darle forma a las ideas con perseverancia.
+              <br><br>
+              Lo que me motiva es crecer como profesional, ser reconocido y valorado, y demostrar que la dedicación y la
+              constancia pueden transformar la curiosidad en resultados reales. Mi historia es la de alguien que no se
+              rinde, que encuentra en cada reto una oportunidad para avanzar, y que sigue construyendo su camino.
+            </p>
+            <h1 class="english"><span>私 My history</span></h1>
+            <p class="english">
+              My name is JUAN. I am a responsible, curious, and dedicated person who finds in every project an
+              opportunity to grow and learn. Since my teenage years, I discovered, without realizing it, that computer
+              science was my natural path. I did not have a particularly memorable childhood, but curiosity and the
+              desire to learn became my driving force, leading me to learn everything I know.
+              <br><br>
+              I have always been attracted to technology as a gateway to the world, and I spend much of my time
+              exploring and learning new ways to create. 3D came to me as a perfect blend of technique and art, and
+              although I never considered myself an artist, I have learned to shape ideas with perseverance.
+              <br><br>
+              What motivates me is to grow as a professional, to be recognized and valued, and to demonstrate that
+              dedication and perseverance can transform curiosity into real results. My story is that of someone who
+              does not give up, who finds in every challenge an opportunity to move forward, and who continues to build
+              his path.
+            </p>
+          </article>
+
+        </div>
+        <div id="blockArt03">
+          <canvas id="CanvasServices" data-speed="1" data-lag="0"></canvas>
+          <article id="art3">
+            <h1 class="spanish"><span>奉 Servicios</span></h1>
+            <p class="spanish">
+              Ofrezco soluciones globales en diseño y desarrollo web, creación de identidad de marca, tarjetas de
+              presentación y señalética personalizada, abarcando todo el proceso desde la conceptualización creativa
+              hasta la implementación final. Estos servicios se complementan con edición profesional de video y
+              fotografía, así como con modelado 3D especializado en productos, arquitectura y proyectos inmobiliarios.
+              <br><br>
+              Asimismo, brindo asesoría técnica en software y mantenimiento de equipos informáticos, garantizando un
+              acompañamiento confiable. Lo invito a explorar cada una de estas propuestas y descubrir cómo
+              pueden impulsar el crecimiento y la proyección de su negocio.
+            </p>
+            <h1 class="english"><span>奉 Services</span></h1>
+            <p class="english">
+              I offer comprehensive solutions in web design and development, brand identity creation, business cards,
+              and custom signage, covering the entire process from creative conceptualization to final implementation.
+              These services are complemented by professional video and photography editing, as well as specialized 3D
+              modeling for products, architecture, and real estate projects.
+              <br><br>
+              I also provide technical advice on software and computer equipment maintenance, guaranteeing reliable
+              support. I invite you to explore each of these proposals and discover how they can boost the growth and
+              visibility of your business.
+            </p>
+          </article>
+
+        </div>
+
+        <div id="blockArt04">
+          <canvas id="CanvasContact" data-speed="1" data-lag="0"></canvas>
+          <article id="art4">
+            <h1 class="spanish"><span>接 Contacto</span></h1>
+            <p class="spanish">
+              Para iniciar la planificación de su proyecto, le invito a realizar su solicitud a través de la sección de
+              contacto. Desde allí podremos coordinar los detalles específicos, establecer prioridades y negociar
+              condiciones económicas de manera personalizada. Cada servicio está descrito con más detalles para que
+              pueda explorar sus características y seleccionar el que se ajusten mejor a sus necesidades.
+              <br><br>
+              Actualmente, ofrezco atención a nivel nacional en Colombia, colaborando con emprendedores, empresas y
+              profesionales en distintas regiones del país. Asimismo, extiendo mis servicios a clientes internacionales
+              garantizando resultados de alta calidad sin
+              importar la ubicación.
+              <br><br>
+              Mi compromiso es brindar soluciones creativas, funcionales y profesionales, acompañando cada etapa
+              del proceso con asesoría experta y atención personalizada.
+            </p>
+            <h1 class="english"><span>接 Contact</span></h1>
+            <p class="english">
+              To begin planning your project, I invite you to submit your request through the contact section.
+              From there, we can coordinate the specific details, establish priorities, and negotiate
+              financial terms on a personalized basis. Each service is described in more detail so that you can
+              explore its features and select the one that best suits your needs.
+              <br><br>
+              Currently, I offer nationwide service in Colombia, collaborating with entrepreneurs, companies, and
+              professionals in different regions of the country. I also extend my services to international clients,
+              guaranteeing high-quality results regardless of
+              location.
+              <br><br>
+              My commitment is to provide creative, functional, and professional solutions, accompanying each stage
+              of the process with expert advice and personalized attention.
+            </p>
+          </article>
+        </div>
+      </main>
+
+
+
+
+
+      <footer>
+        <div id="footerCont">
+          <div id="footerbtn">
+            <label class="switch">
+              <input id="myButton" class="audioclick" onclick="myFunction()" type="checkbox" title="theme" checked />
+              <span class="sliderSwitch lightone buzz"></span>
+            </label>
+            <div id="language-switch-button"></div>
+          </div>
+          <br /><br />
+          <p class="spanish">Todos los derechos reservados ©2026 [MMXXVI]</p>
+          <p class="english">All rights reserved ©2026 [MMXXVI]</p>
+          <br />
+          <p class="spanish">Creado por JUANHDA CX.</p>
+          <p class="english">Created by JUANHDA CX.</p>
+          <br />
+          <p class="spanish">Versión 3.6</p>
+          <p class="english">Version 1.0</p>
+          <br />
+          <p><a href="mailto:juan153v0@outlook.com" class="audioclick palette_one">Juan153v0@outlook.com</a></p>
+          <p></p>
+        </div>
+      </footer>
+    </div>
+  </div>
+  <button id="Fbutton" class="audioclick" type="button" title="btn"><img alt="arrowup" id="arrowup"
+      src="icons/arrow_to_up.svg" /></button>
+
+  <div class="cursor-circle"></div>
+  <div class="loader"></div>
+</body>
+
+
+</html>
