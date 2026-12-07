@@ -1,0 +1,822 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t === "dark" || (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.classList.add("dark-mode");
+      }
+      if (localStorage.getItem("language") === "English") {
+        document.documentElement.lang = "en";
+      }
+    })();
+  </script>
+  <script>
+    // Loader safety net: if DOMContentLoaded never fires (hung resource), hide it anyway
+    setTimeout(function () {
+      var l = document.querySelector(".loader");
+      if (l && l.className.indexOf("hidden") === -1) l.className += " hidden";
+    }, 2000);
+  </script>
+  <meta id="theme-color-meta" name="theme-color" content="cccccc" data-light-color="#b8b9ff">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <link rel="canonical" href="https://mega-cx-studios.github.io/services.html">
+  <!-- Schema local (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://mega-cx-studios.github.io/#business",
+          "name": "Mega CX Studios",
+          "alternateName": "JUANHDA CX",
+          "url": "https://mega-cx-studios.github.io/",
+          "logo": "https://mega-cx-studios.github.io/icons/favicon_home.png",
+          "image": "https://mega-cx-studios.github.io/src/mega_v4_notCX.webp",
+          "description": "Mega CX Studios crea visualización arquitectónica, visualización de producto 3D, modelado 3D, animación y recorridos virtuales 360 para estudios de arquitectura, constructoras, inmobiliarias y marcas.",
+          "telephone": "+57 322 4100616",
+          "email": "juan153v0@outlook.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Chinavita",
+            "addressRegion": "Boyacá",
+            "addressCountry": "CO"
+          },
+          "areaServed": [
+            { "@type": "City", "name": "Bogotá" },
+            { "@type": "AdministrativeArea", "name": "Boyacá" },
+            { "@type": "Country", "name": "Colombia" },
+            { "@type": "Place", "name": "América Latina" },
+            { "@type": "Place", "name": "Sudamérica" }
+          ],
+          "knowsLanguage": ["es", "en"],
+          "serviceType": [
+            "Visualización arquitectónica",
+            "Renders 3D",
+            "Visualización de producto 3D",
+            "Modelado 3D",
+            "Animación 3D",
+            "Recorridos virtuales 360",
+            "Diseño web",
+            "Edición de video"
+          ],
+          "founder": {
+            "@type": "Person",
+            "name": "Juan David Tovar Muñoz",
+            "alternateName": "JUANHDA CX",
+            "jobTitle": "3D Artist and Visualizer"
+          },
+          "sameAs": [
+            "https://megacx.artstation.com/",
+            "https://www.behance.net/juanhda-cx",
+            "https://www.linkedin.com/in/juan-david-tovar-munoz-3d/",
+            "https://www.linkedin.com/company/mega-cx-studios/",
+            "https://dribbble.com/MegaCX",
+            "https://www.instagram.com/mega.cx/",
+            "https://github.com/JUANHDA-CX"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://mega-cx-studios.github.io/#website",
+          "url": "https://mega-cx-studios.github.io/",
+          "name": "Mega CX Studios",
+          "inLanguage": ["es", "en"],
+          "publisher": { "@id": "https://mega-cx-studios.github.io/#business" }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://mega-cx-studios.github.io/services.html#webpage",
+          "url": "https://mega-cx-studios.github.io/services.html",
+          "name": "Servicios de modelado 3D, Diseño Gráfico, Edición de Videos y Fotos, Desarrollo Web | Mega CX Studios - Servicios",
+          "isPartOf": { "@id": "https://mega-cx-studios.github.io/#website" },
+          "about": { "@id": "https://mega-cx-studios.github.io/#business" },
+          "inLanguage": "es"
+        }
+      ]
+    }
+  </script>
+  <meta name="description"
+    content="Descubre los servicios de Mega CX Studios: diseño web, modelado 3D, edición de video, fotografía y desarrollo." />
+  <meta name="keywords"
+    content="Edición de Video, Edición de Fotos, Juegos, Películas, Diseño, Modelado 3D, Web, Programas, Software" />
+  <!-- Metaetiquetas - Open Graph -->
+  <meta property="og:title" content="Servicios de modelado 3D, Diseño Gráfico, Edición de Videos y Fotos, Desarrollo Web | Mega CX Studios - Servicios" />
+  <meta property="og:description"
+    content="Mega CX Studios, servicios de diseño web, modelado 3D, edición de video y más. ¡Bienvenido!" />
+  <meta property="og:image" content="https://mega-cx-studios.github.io/src/mega_v4_notCX.webp" />
+  <meta property="og:url" content="https://mega-cx-studios.github.io/services.html" />
+  <meta name="author" content="Mega CX" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios de modelado 3D, Diseño Gráfico, Edición de Videos y Fotos, Desarrollo Web | Mega CX Studios - Servicios</title>
+  <link rel="stylesheet" type="text/css" media="screen" href="styles.css?v=1.0" />
+  <link rel="stylesheet" type="text/css" media="screen" href="services.css?v=1.0" />
+  <link rel="icon" href="icons/favicon_services.png" type="image/png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://kit.fontawesome.com" crossorigin>
+  <script src="https://kit.fontawesome.com/ae03bf6f9c.js" crossorigin="anonymous" defer></script>
+  <script src="main.js?v=1.0" defer></script>
+  <script src="menuMobile.js" defer></script>
+  <!--GSAP-->
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/SplitText.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/TextPlugin.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/ScrollSmoother.min.js" defer></script>
+  <script src="anim.js" defer></script>
+
+  <!--Modales servicios: apertura con carga bajo demanda + cierre Escape/fondo-->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const modals = document.querySelectorAll(".w3-modal");
+
+      function closeModal(modal) {
+        modal.style.display = "none";
+        document.body.style.overflow = "";
+      }
+
+      function openModal(id) {
+        const m = document.getElementById(id);
+        if (!m) return;
+        const show = function () {
+          m.style.display = "flex";
+          document.body.style.overflow = "hidden";
+        };
+        const img = m.querySelector('img[data-src]');
+        if (img && img.dataset.src) {
+          const src = img.dataset.src;
+          img.removeAttribute('data-src');
+          let done = false;
+          const finish = function () {
+            if (done) return;
+            done = true;
+            img.src = src;
+            if (img.decode) {
+              img.decode().then(show).catch(show);
+            } else {
+              show();
+            }
+          };
+          const pre = new Image();
+          pre.decoding = "async";
+          let preDone = false;
+          const preFinish = function () {
+            if (preDone) return;
+            preDone = true;
+            finish();
+          };
+          if (pre.decode) {
+            pre.src = src;
+            pre.decode().then(preFinish).catch(preFinish);
+          } else {
+            pre.onload = preFinish;
+            pre.onerror = preFinish;
+            pre.src = src;
+            if (pre.complete) preFinish();
+          }
+          setTimeout(preFinish, 2500);
+        } else {
+          show();
+        }
+      }
+
+      document.querySelectorAll(".Box-buttonModal[data-modal]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          openModal(btn.dataset.modal);
+        });
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key !== "Escape") return;
+        modals.forEach(function (m) {
+          if (m.style.display === "flex") closeModal(m);
+        });
+      });
+
+      modals.forEach(function (m) {
+        m.addEventListener("click", function (event) {
+          if (event.target === m) closeModal(m);
+        });
+      });
+    });
+  </script>
+
+  <!-- Seasonal effects (0 = off, 1 = Halloween, 2 = Christmas): see effects.js -->
+  <script src="effects.js" defer></script>
+
+</head>
+
+<body class="palette_two">
+  <script>
+    // Anti-FOUC: copia el tema al body antes del primer paint (body.dark-mode)
+    if (document.documentElement.classList.contains("dark-mode")) {
+      document.body.classList.add("dark-mode");
+    }
+  </script>
+  <div id="scroll"></div>
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+      <header>
+        <!--Menu Desktop-->
+        <div class="Nav-Container HomeGnavDesktop ">
+          <div class="Nav-Component backdrop palette_two">
+            <nav class="Nav-PrimaryH">
+              <ul>
+                <li>
+                  <a href="index.html" class="audioclick">
+                    <i class="fa-solid fa-house"></i>
+                    <span class="menu-spanish">Inicio</span>
+                    <span class="menu-english">Home</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="services.html" class="audioclick">
+                    <i class="fa-solid fa-user-gear"></i>
+                    <span class="menu-spanish">Servicios</span>
+                    <span class="menu-english">Services</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="gallery.html" class="audioclick">
+                    <i class="fa-solid fa-images"></i>
+                    <span class="menu-spanish">Galería</span>
+                    <span class="menu-english">Gallery</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="contact.html" class="audioclick">
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                    <span class="menu-spanish">Contacto</span>
+                    <span class="menu-english">Contact</span>
+                  </a>
+                </li>
+              </ul>
+            </nav>
+            <div class="menu-banner">
+              <img src="src/mega_v4_notCX.webp" alt="MEGA CX Logo">
+              <span>MEGA CX STUDIOS</span>
+            </div>
+          </div>
+        </div>
+
+        <!--Menu Mobile-->
+        <div role="navigation" class="menuMobile">
+          <!-- Contenedor superior fijo -->
+          <div class="header-mobile palette_two">
+            <div class="menu-banner">
+              <img src="src/mega_v4_notCX.webp" alt="MEGA CX Logo">
+              <span>MEGA CX STUDIOS</span>
+            </div>
+
+            <!-- Botón hamburguesa -->
+            <button id="menuToggle" class="hamburger-btn buzz audioclick">
+              <span class="line top"></span>
+              <span class="line middle"></span>
+              <span class="line bottom"></span>
+            </button>
+          </div>
+          <!-- Menú móvil -->
+          <nav id="mobileMenu" class="mobile-menu palette_two">
+            <div class="menu-content">
+              <ul id="menuMobile">
+                <li>
+                  <a href="index.html" class="spanish buzz audioclick">
+                    <i class="fa-solid fa-house"></i>
+                    Inicio</a>
+                  <a href="index.html" class="english buzz audioclick">
+                    <i class="fa-solid fa-house"></i>
+                    Home
+                  </a>
+                </li>
+                <li>
+                  <a href="services.html" class="spanish buzz audioclick">
+                    <i class="fa-solid fa-user-gear"></i>
+                    Servicios</a>
+                  <a href="services.html" class="english buzz audioclick">
+                    <i class="fa-solid fa-user-gear"></i>
+                    Services</a>
+                </li>
+                <li>
+                  <a href="gallery.html" class="spanish buzz audioclick">
+                    <i class="fa-solid fa-images"></i>
+                    Galería</a>
+                  <a href="gallery.html" class="english buzz audioclick">
+                    <i class="fa-solid fa-images"></i>
+                    Gallery</a>
+                </li>
+                <li>
+                  <a href="contact.html" class="spanish buzz audioclick">
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                    Contacto</a>
+                  <a href="contact.html" class="english buzz audioclick">
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                    Contact</a>
+                </li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+      </header>
+      <main>
+        <h1 class="MainH1 spanish">CONTRATA UN SERVICIO</h1>
+        <h1 class="MainH1 english">CONTRACT A SERVICE</h1>
+        <div class="box-grid-container">
+          <!--Box1-->
+          <div class="box-grid-item">
+            <div class="Box-style">
+              <div class="img-services"><img src="src/Service_3D.png" alt="Service 3D" width="384" height="384"
+                  loading="eager" decoding="async" fetchpriority="high" /></div>
+
+              <span class="box-text">
+                <h2 class="box-tittle spanish">Modelado 3D</h2>
+                <h2 class="box-tittle english">Modeling 3D</h2>
+                <p class="spanish">
+                  Creación y diseño de modelado 3D, para arquitectura, assets, mecánica y animaciones, para todas las
+                  plataformas (No se incluye impresion 3D).
+                </p>
+                <p class="english">
+                  Creation and design of 3D modeling, for architecture, assets, mechanics, and animations, for all
+                  platforms
+                  (3D printing not included).
+                </p>
+              </span>
+              <div class="Box-buttonModal audioclick buzz w3-button w3-black" data-modal="id01">
+                <i class="fas fa-plus"></i>
+              </div>
+            </div>
+          </div>
+
+          <!--Box2-->
+          <div class="box-grid-item">
+            <div class="Box-style">
+              <div class="img-services"><img src="src/Service_Design.png" alt="Service Design" width="384" height="384"
+                  loading="eager" decoding="async" fetchpriority="high" /></div>
+
+              <span class="box-text">
+                <h2 class="box-tittle spanish">Diseño</h2>
+                <h2 class="box-tittle english">Design</h2>
+                <p class="spanish">
+                  Diseño de todo tipo, logos, volantes, tarjetas, etc, versiones en digital e impresa, no se incluye el
+                  servicio de impresión, ademas de diseño
+                  web para su sitio web.
+                </p>
+                <p class="english">
+                  Design of all kinds, logos, flyers, cards, etc., digital and printed versions. Printing service is not
+                  included. In addition, web design for
+                  your website.
+                </p>
+              </span>
+              <div class="Box-buttonModal audioclick buzz w3-button w3-black" data-modal="id02">
+                <i class="fas fa-plus"></i>
+              </div>
+            </div>
+          </div>
+
+          <!--Box3-->
+          <div class="box-grid-item">
+            <div class="Box-style">
+              <div class="img-services"><img src="src/Service_Video.png" alt="Service Video" width="384" height="384"
+                  loading="eager" decoding="async" fetchpriority="high" /></div>
+
+              <span class="box-text">
+                <h2 class="box-tittle spanish">Edición de Video</h2>
+                <h2 class="box-tittle english">Video Editing</h2>
+                <p class="spanish">
+                  Cortometrajes, videos publicitarios, animaciones, etc (La calidad también puede variar de acuerdo a
+                  los
+                  archivos originales de base).
+                </p>
+                <p class="english">
+                  Short films, advertising videos, animations, etc. (The quality can also vary according to
+                  the original base files).
+                </p>
+              </span>
+              <div class="Box-buttonModal audioclick buzz w3-button w3-black" data-modal="id03">
+                <i class="fas fa-plus"></i>
+              </div>
+            </div>
+          </div>
+
+          <!--Box4-->
+          <div class="box-grid-item">
+            <div class="Box-style">
+              <div class="img-services"><img src="src/Service_Photo.png" alt="Service Photo" width="384" height="384"
+                  loading="lazy" decoding="async" /></div>
+
+              <span class="box-text">
+                <h2 class="box-tittle spanish">Edición Fotográfica</h2>
+                <h2 class="box-tittle english">Photo Editing</h2>
+                <p class="spanish">
+                  Edición fotográfica, arreglos de color y correcciones (No se incluye el servicio de fotografiá ni el
+                  revelado de fotos físicas o impresión).
+                </p>
+                <p class="english">
+                  Photo editing, color adjustments and corrections (Photography service or development of physical
+                  photos or
+                  printing not included).
+                </p>
+              </span>
+              <div class="Box-buttonModal audioclick buzz w3-button w3-black" data-modal="id04">
+                <i class="fas fa-plus"></i>
+              </div>
+            </div>
+          </div>
+
+          <!--Box5-->
+          <div class="box-grid-item">
+            <div class="Box-style">
+              <div class="img-services"><img src="src/Service_Development.png" alt="Service Development" width="384"
+                  height="384" loading="lazy" decoding="async" /></div>
+
+              <span class="box-text">
+                <h2 class="box-tittle spanish">Desarrollo</h2>
+                <h2 class="box-tittle english">Development</h2>
+                <p class="spanish">
+                  Todo tipo software de diseño, creación, gestión, ofimática, edición, multimedia, protección,
+                  optimización,
+                  herramientas de todo tipo, con su
+                  instalación.
+                </p>
+                <p class="english">
+                  All types of software for design, creation, management, office, editing, multimedia, protection,
+                  optimization, all kinds of tools, with their
+                  installation.
+                </p>
+              </span>
+              <div class="Box-buttonModal audioclick buzz w3-button w3-black" data-modal="id05">
+                <i class="fas fa-plus"></i>
+              </div>
+            </div>
+          </div>
+
+          <!--Box6-->
+          <div class="box-grid-item">
+            <div class="Box-style">
+              <div class="img-services"><img src="src/Service_Utilities.png" alt="Service Utilities" width="384"
+                  height="384" loading="lazy" decoding="async" /></div>
+
+              <span class="box-text">
+                <h2 class="box-tittle spanish">Utilidades</h2>
+                <h2 class="box-tittle english">Utilities</h2>
+                <p class="spanish">
+                  Instalación de software, formateo, arreglos de todo tipo (solo software), antivirus, optimización y
+                  limpieza, actualización, configuración, etc.
+                </p>
+                <p class="english">
+                  Software installation, formatting, all kinds of fixes (software only), antivirus, optimization and
+                  cleaning, updating, configuration, etc.
+                </p>
+              </span>
+              <div class="Box-buttonModal audioclick buzz w3-button w3-black" data-modal="id06">
+                <i class="fas fa-plus"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+      </main>
+
+
+
+
+      <footer>
+        <div id="footerCont">
+          <div id="footerbtn">
+            <label class="switch">
+              <input id="myButton" class="audioclick" onclick="myFunction()" type="checkbox" title="theme" checked />
+              <span class="sliderSwitch lighttwo buzz"></span>
+            </label>
+            <div id="language-switch-button"></div>
+          </div>
+          <br /><br />
+          <p class="spanish">Todos los derechos reservados ©2026 [MMXXVI]</p>
+          <p class="english">All rights reserved ©2026 [MMXXVI]</p>
+          <br />
+          <p class="spanish">Creado por JUANHDA CX.</p>
+          <p class="english">Created by JUANHDA CX.</p>
+          <br />
+          <p class="spanish">Versión 3.6</p>
+          <p class="english">Version 1.0</p>
+          <br />
+          <p><a href="mailto:juan153v0@outlook.com" class="audioclick palette_one">Juan153v0@outlook.com</a></p>
+          <p></p>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!--Modal Content1-->
+  <div id="id01" class="w3-modal">
+    <div class="w3-modal-content">
+      <div class="w3-container">
+        <span onclick="document.getElementById('id01').style.display='none'; document.body.style.overflow='';"
+          class="w3-button w3-display-topright audioclick"><i class="fas fa-plus"></i></span>
+        <div class="img-modal"><img data-src="src/P_3D.webp"
+            src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Service 3D"
+            width="1024" height="1024" loading="lazy" decoding="async" /></div>
+        <div class="w3-textblock">
+          <h2 class="spanish"><strong>Detalles del Servicio:</strong></h2>
+          <h2 class="english"><strong>Service Details:</strong></h2>
+          <p class="spanish">
+            Realizamos visualización 3D de cualquier concepto, idea o plano para productos, inmuebles o proyectos
+            arquitectónicos, abarcando espacios interiores y exteriores. Nuestro trabajo contempla desde el modelado 3D,
+            mapeado UV, texturizado e iluminación, hasta el renderizado final. Adaptamos el contenido a imágenes fijas,
+            animaciones en video o recorridos virtuales en tiempo real. Definimos cada presupuesto según la escala,
+            plazos, revisiones y formato.
+          </p>
+          <p class="english">
+            We create 3D visualizations for any concept, idea, or plan for products, real estate, or architectural
+            projects, covering both interior and exterior spaces. Our work ranges from 3D modeling, UV mapping,
+            texturing, and lighting to the final rendering. We adapt content to still images, video animations, or
+            real-time virtual walkthroughs. We calculate each budget according to project scale, deadlines, revisions,
+            and required formats.
+          </p>
+          <ul class="spanish">
+            <li><strong>Incluye:</strong> Modelado poligonal 3D, UVs, texturizado PBR, iluminación y render,
+              optimización para tiempo real, preparados para impresión 3D.</li>
+            <li><strong>No incluye:</strong> Impresión 3D ni escaneo LiDAR.</li>
+            <li><strong>Tecnologías:</strong> Cinema 4D, Blender, ZBrush, Rhinoceros 3D, Twinmotion, V-Ray, Adobe
+              Substance.</li>
+            <li><strong>PARA:</strong> Diseño de producto, arquitectura, videojuegos o impresión 3D.</li>
+          </ul>
+          <ul class="english">
+            <li><strong>Includes:</strong> 3D polygonal modeling, UVs, PBR texturing, lighting and rendering, real-time
+              optimization, ready for 3D printing.</li>
+            <li><strong>Does not include:</strong> 3D printing or LiDAR scanning.</li>
+            <li><strong>Technologies:</strong> Cinema 4D, Blender, ZBrush, Rhinoceros 3D, Twinmotion, V-Ray, Adobe
+              Substance.</li>
+            <li><strong>FOR:</strong> Product design, architecture, video games or 3D printing.</li>
+          </ul>
+          <p class="spanish">¿Listo para empezar? Escribinos en <a href="contact.html" class="audioclick"
+              style="font-weight:bold; text-decoration:underline; color:#fff;">Contacto</a> y creamos el servicio a tu
+            medida.</p>
+          <p class="english">Ready to start? Write to us at <a href="contact.html" class="audioclick"
+              style="font-weight:bold; text-decoration:underline; color:#fff;">Contact</a> and we will create the
+            service tailored for you.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--Modal Content2-->
+  <div id="id02" class="w3-modal">
+    <div class="w3-modal-content">
+      <div class="w3-container">
+        <span onclick="document.getElementById('id02').style.display='none'; document.body.style.overflow='';"
+          class="w3-button w3-display-topright audioclick"><i class="fas fa-plus"></i></span>
+        <div class="img-modal"><img data-src="src/P_Design.webp"
+            src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Service Design"
+            width="1024" height="1024" loading="lazy" decoding="async" /></div>
+        <div class="w3-textblock">
+          <h2 class="spanish"><strong>Detalles del Servicio:</strong></h2>
+          <h2 class="english"><strong>Service Details:</strong></h2>
+          <p class="spanish">
+            Ofrecemos soluciones completas de diseño gráfico, incluyendo la creación de identidad de marca, banners,
+            letreros, tarjetas de presentación y volantes tanto para medios digitales como impresos. Además, abarcamos
+            la conceptualización y el diseño de sitios web y aplicaciones móviles. Garantizamos resultados creativos,
+            funcionales y alineados con la esencia de tu marca. Prepararemos un paquete personalizado adaptado a la
+            medida de tus necesidades.
+          </p>
+          <p class="english">
+            We offer comprehensive graphic design solutions, including brand identity creation, banners, signage,
+            business cards, and flyers for both digital and print media. Furthermore, we handle the conceptualization
+            and design of websites and mobile applications. We guarantee creative, functional results aligned with the
+            essence of your brand. We will prepare a fully customized package tailored specifically to your needs.
+          </p>
+          <ul class="spanish">
+            <li><strong>Incluye:</strong> Briefing de marca, piezas gráficas, diseño de interfaces, adaptaciones
+              RGB/CMYK.</li>
+            <li><strong>No incluye:</strong> Impresión ni licencias.</li>
+            <li><strong>Tecnologías:</strong> Illustrator, Photoshop, InDesign, Figma, After Effects.</li>
+            <li><strong>PARA:</strong> Emprendedores y pymes.</li>
+          </ul>
+          <ul class="english">
+            <li><strong>Includes:</strong> Brand briefing, graphic pieces, interface design, RGB/CMYK adaptations.</li>
+            <li><strong>Does not include:</strong> Printing or licenses.</li>
+            <li><strong>Technologies:</strong> Illustrator, Photoshop, InDesign, Figma, After Effects.</li>
+            <li><strong>FOR:</strong> Entrepreneurs and SMEs.</li>
+          </ul>
+          <p class="spanish">¿Listo para empezar? Escribinos en <a href="contact.html" class="audioclick"
+              style="font-weight:bold; text-decoration:underline; color:#fff;">Contacto</a> y creamos el servicio a tu
+            medida.</p>
+          <p class="english">Ready to start? Write to us at <a href="contact.html" class="audioclick"
+              style="font-weight:bold; text-decoration:underline; color:#fff;">Contact</a> and we will create the
+            service tailored for you.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--Modal Content3-->
+  <div id="id03" class="w3-modal">
+    <div class="w3-modal-content">
+      <div class="w3-container">
+        <span onclick="document.getElementById('id03').style.display='none'; document.body.style.overflow='';"
+          class="w3-button w3-display-topright audioclick"><i class="fas fa-plus"></i></span>
+        <div class="img-modal"><img data-src="src/P_Video.webp"
+            src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Service Video"
+            width="1024" height="1024" loading="lazy" decoding="async" /></div>
+        <div class="w3-textblock">
+          <h2 class="spanish"><strong>Detalles del Servicio:</strong></h2>
+          <h2 class="english"><strong>Service Details:</strong></h2>
+          <p class="spanish">
+            Ofrecemos edición de video profesional para publicidad, eventos, cortometrajes, animaciones y diversos
+            proyectos audiovisuales. Transformamos tu material original para maximizar su impacto, optimizándolo para
+            cualquier formato, plataforma o medio de difusión. Adaptamos el contenido con un enfoque empresarial,
+            cercano o cinemático según tus objetivos, garantizando una narrativa visual efectiva que conecte con tus
+            clientes potenciales.
+          </p>
+          <p class="english">
+            We offer professional video editing for advertising, events, short films, animations, and various
+            audiovisual projects. We transform your raw footage to maximize its impact, optimizing it for any format,
+            platform, or broadcasting medium. We adapt the content with a corporate, approachable, or cinematic focus
+            depending on your goals, ensuring an effective visual narrative that connects directly with your potential
+            clients.
+          </p>
+          <ul class="spanish">
+            <li><strong>Incluye:</strong> Montaje, corrección color, tratamiento de audio, títulos/motion simple.</li>
+            <li><strong>No incluye:</strong> Rodaje, ni licencias.</li>
+            <li><strong>Tecnologías:</strong> DaVinci Resolve, Premiere Pro, After Effects, Audition.</li>
+            <li><strong>PARA:</strong> Usuarios y pymes.</li>
+          </ul>
+          <ul class="english">
+            <li><strong>Includes:</strong> Editing, color correction, audio treatment, simple titles/motion.</li>
+            <li><strong>Does not include:</strong> Filming or licenses.</li>
+            <li><strong>Technologies:</strong> DaVinci Resolve, Premiere Pro, After Effects, Audition.</li>
+            <li><strong>FOR:</strong> Users and SMEs.</li>
+          </ul>
+          <p class="spanish">¿Listo para empezar? Escribinos en <a href="contact.html" class="audioclick"
+              style="font-weight:bold; text-decoration:underline; color:#fff;">Contacto</a> y creamos el servicio a tu
+            medida.</p>
+          <p class="english">Ready to start? Write to us at <a href="contact.html" class="audioclick"
+              style="font-weight:bold; text-decoration:underline; color:#fff;">Contact</a> and we will create the
+            service tailored for you.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--Modal Content4-->
+  <div id="id04" class="w3-modal">
+    <div class="w3-modal-content">
+      <div class="w3-container">
+        <span onclick="document.getElementById('id04').style.display='none'; document.body.style.overflow='';"
+          class="w3-button w3-display-topright audioclick"><i class="fas fa-plus"></i></span>
+        <div class="img-modal"><img data-src="src/P_Photo.webp"
+            src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Service Photo"
+            width="1024" height="1024" loading="lazy" decoding="async" /></div>
+        <div class="w3-textblock">
+          <h2 class="spanish"><strong>Detalles del Servicio:</strong></h2>
+          <h2 class="english"><strong>Service Details:</strong></h2>
+          <p class="spanish">
+            Ofrecemos servicios de edición y postproducción fotográfica que incluyen corrección de color, retoque
+            avanzado, fotomontaje creativo y ensamblaje de panoramas de 180° y 360°. Abarcamos desde el revelado RAW
+            hasta el archivo final. Trabajamos tanto imágenes individuales como lotes completos de eventos, adaptándonos
+            al volumen y estilo visual que requieras para entregar resultados impecables, coherentes y listos para
+            impresión o medios digitales.
+          </p>
+          <p class="english">
+            We offer photo editing and post-production services including color correction, advanced retouching,
+            creative photomontage, and 180° and 360° panorama stitching. We cover everything from RAW processing to the
+            final file. We work on both single images and complete event batches, adapting to your required volume and
+            visual style to deliver flawless, consistent results ready for print or digital media.
+          </p>
+          <ul class="spanish">
+            <li><strong>Incluye:</strong> Revelado, color, retoque avanzado, fotomontajes, panoramas 180°/360°.</li>
+            <li><strong>No incluye:</strong> Fotografía en sitio, ni impresión física.</li>
+            <li><strong>Tecnologías:</strong> Lightroom, Photoshop, Capture One, PTGui.</li>
+            <li><strong>PARA:</strong> Usuarios y pymes.</li>
+          </ul>
+          <ul class="english">
+            <li><strong>Includes:</strong> Development, color, advanced retouching, photomontages, 180°/360° panoramas.
+            </li>
+            <li><strong>Does not include:</strong> On-site photography or physical printing.</li>
+            <li><strong>Technologies:</strong> Lightroom, Photoshop, Capture One, PTGui.</li>
+            <li><strong>FOR:</strong> Users and SMEs.</li>
+          </ul>
+          <p class="spanish">¿Listo para empezar? Escribinos en <a href="contact.html" class="audioclick"
+              style="font-weight:bold; text-decoration:underline; color:#fff;">Contacto</a> y creamos el servicio a tu
+            medida.</p>
+          <p class="english">Ready to start? Write to us at <a href="contact.html" class="audioclick"
+              style="font-weight:bold; text-decoration:underline; color:#fff;">Contact</a> and we will create the
+            service tailored for you.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--Modal Content5-->
+  <div id="id05" class="w3-modal">
+    <div class="w3-modal-content">
+      <div class="w3-container">
+        <span onclick="document.getElementById('id05').style.display='none'; document.body.style.overflow='';"
+          class="w3-button w3-display-topright audioclick"><i class="fas fa-plus"></i></span>
+        <div class="img-modal"><img data-src="src/P_Develop.webp"
+            src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Service Develop"
+            width="1024" height="1024" loading="lazy" decoding="async" /></div>
+        <div class="w3-textblock">
+          <h2 class="spanish"><strong>Detalles del Servicio:</strong></h2>
+          <h2 class="english"><strong>Service Details:</strong></h2>
+          <p class="spanish">
+            Desarrollamos sitios web a la medida abarcando el desarrollo completo tanto en frontend como en backend.
+            Creamos desde landing pages hasta interfaces responsivas totalmente optimizadas en rendimiento, velocidad,
+            accesibilidad y posicionamiento SEO. Adaptamos cada proyecto a los requisitos específicos de tu negocio,
+            plataforma o marca personal, garantizando un producto digital moderno, altamente funcional y perfectamente
+            diseñado para destacar.
+          </p>
+          <p class="english">
+            We develop custom websites, covering complete frontend and backend development. We create everything from
+            landing pages to responsive interfaces fully optimized for performance, speed, accessibility, and SEO
+            positioning. We tailor every project to the specific requirements of your business, platform, or personal
+            brand, guaranteeing a modern, highly functional digital product designed to stand out.
+          </p>
+          <ul class="spanish">
+            <li><strong>Incluye:</strong> Responsive, SEO técnico, formularios, galerías, visores 360°.</li>
+            <li><strong>No incluye:</strong> Almacenamiento, ni dominio/hosting.</li>
+            <li><strong>Tecnologías:</strong> HTML/CSS/JS, NextJS, Astro, PHP, React, GSAP, Rive.</li>
+            <li><strong>PARA:</strong> Emprendedores y pymes.</li>
+          </ul>
+          <ul class="english">
+            <li><strong>Includes:</strong> Responsive, technical SEO, forms, galleries, 360° viewers.</li>
+            <li><strong>Does not include:</strong> Storage or domain/hosting.</li>
+            <li><strong>Technologies:</strong> HTML/CSS/JS, NextJS, Astro, PHP, React, GSAP, Rive.</li>
+            <li><strong>FOR:</strong> Entrepreneurs and SMEs.</li>
+          </ul>
+          <p class="spanish">¿Listo para empezar? Escribinos en <a href="contact.html" class="audioclick"
+              style="font-weight:bold; text-decoration:underline; color:#fff;">Contacto</a> y creamos el servicio a tu
+            medida.</p>
+          <p class="english">Ready to start? Write to us at <a href="contact.html" class="audioclick"
+              style="font-weight:bold; text-decoration:underline; color:#fff;">Contact</a> and we will create the
+            service tailored for you.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--Modal Content6-->
+  <div id="id06" class="w3-modal">
+    <div class="w3-modal-content">
+      <div class="w3-container">
+        <span onclick="document.getElementById('id06').style.display='none'; document.body.style.overflow='';"
+          class="w3-button w3-display-topright audioclick"><i class="fas fa-plus"></i></span>
+        <div class="img-modal"><img data-src="src/P_Utilities.webp"
+            src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Service Utilities"
+            width="1024" height="1024" loading="lazy" decoding="async" /></div>
+        <div class="w3-textblock">
+          <h2 class="spanish"><strong>Detalles del Servicio:</strong></h2>
+          <h2 class="english"><strong>Service Details:</strong></h2>
+          <p class="spanish">
+            Nos especializamos en el montaje de hardware, mantenimiento y optimización de PC de escritorio, laptops y
+            dispositivos móviles. Ofrecemos formateo e instalación de sistemas operativos como Windows, Linux y macOS,
+            además de custom ROMs en Android. Brindamos asesoría en la instalación de software, videojuegos y servicios
+            enfocados en la seguridad y protección de datos. Garantizamos un trabajo profesional adaptado a las
+            necesidades de cada cliente.
+          </p>
+          <p class="english">
+            We specialize in custom hardware assembly, maintenance, and optimization for desktop PCs, laptops, and
+            mobile devices. We offer OS formatting and installation for Windows, Linux, and macOS, as well as custom
+            ROMs for Android. We provide consulting for software setup, video games, and services focused on security
+            and data protection. We guarantee professional work tailored to the individual needs of every client.
+          </p>
+          <ul class="spanish">
+            <li><strong>Incluye:</strong> Formateo, instalación Windows/Linux/macOS/ROMs Android, programas/juegos,
+              limpieza malware.</li>
+            <li><strong>No incluye:</strong> Reparación de hardware, ni recuperación con daño físico.</li>
+            <li><strong>Tecnologías:</strong> Windows, Linux, macOS, ROMs Android.</li>
+            <li><strong>PARA:</strong> Usuarios y pymes.</li>
+          </ul>
+          <ul class="english">
+            <li><strong>Includes:</strong> Formatting, Windows/Linux/macOS/Android ROMs installation, programs/games,
+              malware cleanup.</li>
+            <li><strong>Does not include:</strong> Hardware repair or physical damage recovery.</li>
+            <li><strong>Technologies:</strong> Windows, Linux, macOS, Android ROMs.</li>
+            <li><strong>FOR:</strong> Users and SMEs.</li>
+          </ul>
+          <p class="spanish">¿Listo para empezar? Escribinos en <a href="contact.html" class="audioclick"
+              style="font-weight:bold; text-decoration:underline; color:#fff;">Contacto</a> y creamos el servicio a tu
+            medida.</p>
+          <p class="english">Ready to start? Write to us at <a href="contact.html" class="audioclick"
+              style="font-weight:bold; text-decoration:underline; color:#fff;">Contact</a> and we will create the
+            service tailored for you.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <button id="Fbutton" class="audioclick" type="button" title="btn"><img alt="arrowup" id="arrowup"
+      src="icons/arrow_to_up.svg" /></button>
+
+  <div class="cursor-circle"></div>
+  <div class="loader"></div>
+
+</body>
+
+
+
+</html>

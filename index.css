@@ -1,0 +1,707 @@
+﻿.banner-container-GSAP {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+@media only screen and (max-width: 600px) {
+  .banner-container-GSAP {
+    position: relative;
+  }
+}
+
+.parallax-bg-GSAP {
+  position: absolute;
+  width: 100% !important;
+  height: 100vh;
+  /*125vh*/
+  background-size: cover;
+  background-position: center;
+  will-change: transform;
+}
+
+@media only screen and (max-width: 600px) {
+  .parallax-bg-GSAP {
+    height: 125vh;
+  }
+}
+
+.parallax-bg-GSAP.far {
+  background-image: url("src/parallax_Far_LIGHT.webp");
+  z-index: 1;
+}
+
+.parallax-bg-GSAP.mid {
+  background-image: url("src/parallax_Medium_LIGHT.webp");
+  z-index: 2;
+}
+
+.parallax-bg-GSAP.close {
+  background-image: url("src/parallax_Near_LIGHT.webp");
+  z-index: 3;
+}
+
+.dark-mode .parallax-bg-GSAP.far {
+  background-image: url("src/parallax_Far_DARK.webp");
+  z-index: 1;
+}
+
+.dark-mode .parallax-bg-GSAP.mid {
+  background-image: url("src/parallax_Medium_DARK.webp");
+  z-index: 2;
+}
+
+.dark-mode .parallax-bg-GSAP.close {
+  background-image: url("src/parallax_Near_DARK.webp");
+  z-index: 3;
+}
+
+.banner-tittle-content-GSAP {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 4;
+}
+
+/*Menu secondario*/
+#Nav_secondary {
+  position: relative;
+  top: 0;
+  z-index: 1;
+}
+
+/*Mobile Device*/
+@media only screen and (max-width: 600px) {
+  #Nav_secondary ul {
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+}
+
+/*Desktop Device*/
+@media only screen and (min-width: 601px) {
+  .HomeGnavMobile {
+    display: none !important;
+  }
+}
+
+#Nav_secondary ul>li {
+  list-style: none;
+  display: inline;
+  color: white;
+  background-color: var(--palette_text_white);
+  box-shadow: 5px 5px 15px #00000020;
+  margin: 0 10px 0 10px;
+  padding: 16px;
+  border-radius: 10px;
+  line-height: 1;
+  transition: 0.25s;
+  cursor: url("src/cursor_pointer.png"), pointer;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+@media only screen and (max-width: 600px) {
+  #Nav_secondary ul>li {
+    margin: 0;
+    padding: 16px;
+    width: auto;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+.dark-mode #Nav_secondary ul>li {
+  background-color: var(--palette_text_black);
+  box-shadow: 5px 5px 15px #00000020;
+}
+
+#Nav_secondary li a {
+  text-decoration: none;
+  color: var(--palette_text_black);
+  font-family: OxfordStreet;
+  font-size: 18px;
+  cursor: url("src/cursor_pointer.png"), pointer;
+}
+
+@media only screen and (max-width: 600px) {
+  #Nav_secondary li a {
+    font-size: 24px;
+  }
+}
+
+.dark-mode #Nav_secondary li a {
+  color: var(--palette_text_white);
+}
+
+/*Menu retractil*/
+#emergent {
+  position: relative;
+  height: 50px;
+  width: 50px;
+  right: 0;
+  margin-right: 0px;
+  padding-right: 0%;
+}
+
+/*Mobile Device*/
+@media only screen and (max-width: 600px) {
+  #emergent {
+    display: none;
+  }
+}
+
+/*Tablet Device*/
+@media only screen and (min-width: 601px) {
+  #emergent {
+    display: none;
+  }
+}
+
+/*Tablet Device*/
+@media only screen and (min-width: 1024px) {
+  #emergent {
+    display: block;
+    padding-right: 5%;
+  }
+}
+
+@media only screen and (min-width: 2560px) {
+  #emergent {
+    padding-right: 25%;
+  }
+}
+
+#hexeBG {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: var(--palette_text_white);
+  box-shadow: 5px 5px 15px #00000020;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  z-index: 5;
+  cursor: url("src/cursor_pointer.png"), pointer;
+}
+
+.dark-mode #hexeBG {
+  background-color: var(--palette_dark_accent_main);
+  box-shadow: 5px 5px 15px #00000080;
+}
+
+#hexeBG::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  background-color: hsla(0, 0%, 0%, 0.5);
+  opacity: 0%;
+  border-radius: 50%;
+  transform: translate(-50%, -50%) scale(1);
+  transition: transform 0.5s;
+  transition: 1s;
+  z-index: 4;
+}
+
+.dark-mode #hexeBG::after {
+  background-color: var(--palette_dark_accent_one);
+}
+
+#hexeBG:hover::after {
+  opacity: 30%;
+  transform: translate(-50%, -50%) scale(15);
+}
+
+#hexeBG>a {
+  color: var(--palette_text_black);
+  transform: rotate(0deg);
+  transition: transform 0.3s ease-in-out;
+  /*
+  animation: BTsite1 5s infinite ease-in-out;*/
+}
+
+.dark-mode #hexeBG>a {
+  color: var(--palette_text_white);
+}
+
+#hexeBG>a>i {
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#hexeBG>a>i:hover::after {
+  font-size: 14px;
+}
+
+#flex {
+  width: 0px;
+  height: 50px;
+  background-color: rgba(18, 145, 184, 0);
+  right: calc(100% + -40px);
+  position: absolute;
+  transition: width 1s;
+  transition-timing-function: ease;
+}
+
+.siteicons>a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--palette_text_black);
+  text-decoration: none;
+  cursor: url("src/cursor_pointer.png"), pointer;
+}
+
+.dark-mode .siteicons>a {
+  color: var(--palette_text_white);
+}
+
+.siteicons>a>i {
+  font-size: 18px;
+  cursor: url("src/cursor_pointer.png"), pointer;
+}
+
+.siteicons {
+  width: 30px;
+  height: 30px;
+  background-color: var(--palette_text_white);
+  border-radius: 25%;
+  top: 50%;
+  transform: translateY(-50%);
+  position: absolute;
+  z-index: 4;
+  cursor: url("src/cursor_pointer.png"), pointer;
+}
+
+.dark-mode .siteicons {
+  background-color: var(--palette_dark_accent_two);
+}
+
+.siteicons:hover {
+  background-color: var(--palette_text_white);
+}
+
+.dark-mode .siteicons>a:hover {
+  color: var(--palette_dark_accent_two);
+}
+
+.dark-mode .siteicons:hover {
+  background-color: var(--palette_dark_accent_main);
+}
+
+#site1 {
+  right: 0%;
+}
+
+#site2 {
+  right: 25%;
+}
+
+#site3 {
+  right: 50%;
+}
+
+#site4 {
+  right: 75%;
+}
+
+#site5 {
+  right: 100%;
+}
+
+#site6 {
+  right: 125%;
+}
+
+/*Tablet Device*/
+@media only screen and (max-width: 900px) {
+  #site2 {
+    right: 22%;
+  }
+}
+
+@media only screen and (max-width: 900px) {
+  #site3 {
+    right: 44%;
+  }
+}
+
+@media only screen and (max-width: 900px) {
+  #site4 {
+    right: 66%;
+  }
+}
+
+@media only screen and (max-width: 900px) {
+  #site5 {
+    right: 88%;
+  }
+}
+
+@media only screen and (max-width: 900px) {
+  #site6 {
+    right: 110%;
+  }
+}
+
+.logocx {
+  height: 200px;
+  width: auto;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/*Tablet Device*/
+@media only screen and (min-width: 601px) and (max-width: 1024px) {
+  .logocx {
+    height: 250px;
+  }
+}
+
+.tittle-one {
+  background-color: var(--palette_text_black);
+  background-image: none;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: OxfordStreet;
+  font-weight: 900;
+  text-align: center;
+  letter-spacing: 5px;
+  -webkit-transition-property: all;
+  -webkit-transition-duration: 1.5s;
+  transition-property: all;
+  transition-duration: 1.5s;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.dark-mode .tittle-one {
+  background-image: linear-gradient(270deg, #b90f10, #4b1eff);
+}
+
+.tittle-one {
+  animation: tittle-one 3s infinite;
+}
+
+@media only screen and (max-width: 600px) {
+  .tittle-one {
+    font-size: 2.2rem;
+  }
+}
+
+@media only screen and (min-width: 601px) {
+  .tittle-one {
+    font-size: 3rem;
+  }
+}
+
+@media only screen and (min-width: 1024px) {
+  .tittle-one {
+    font-size: 4rem;
+  }
+}
+
+#art0 {
+  position: relative;
+  color: var(--palette_text_black);
+  font-family: OxfordStreet;
+  text-align: center;
+  text-shadow: none;
+  user-select: none;
+  font-weight: bold;
+}
+
+.dark-mode #art0 {
+  color: var(--palette_text_white);
+  text-shadow: 0px 0px 32px hsla(0, 0%, 0%, 0.5);
+}
+
+@media only screen and (max-width: 600px) {
+  #art0 {
+    font-size: 6rem;
+    height: 12.5rem;
+    line-height: 6rem;
+  }
+}
+
+@media only screen and (min-width: 601px) {
+  #art0 {
+    font-size: 8rem;
+    height: 14rem;
+    line-height: 8rem;
+  }
+}
+
+@media only screen and (min-width: 720px) {
+  #art0 {
+    font-size: 6rem;
+    height: 5rem;
+    white-space: nowrap;
+  }
+}
+
+@media only screen and (min-width: 1024px) {
+  #art0 {
+    font-size: 8rem;
+    height: 8rem;
+  }
+}
+
+#art1 {
+  position: relative;
+  color: var(--palette_text_black);
+  text-align: center;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  white-space: nowrap;
+  user-select: none;
+}
+
+/* El lema del heroe es un <h2>: se anulan los valores por defecto del navegador
+   para conservar exactamente el aspecto que tenia el <p>. */
+#art1 h2 {
+  margin: 0;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+@media only screen and (max-width: 600px) {
+  #art1 {
+    font-size: 1rem;
+  }
+}
+
+@media only screen and (min-width: 601px) {
+  #art1 {
+    font-size: 1.2rem;
+  }
+}
+
+@media only screen and (min-width: 720px) {
+  #art1 {
+    font-size: 1.5rem;
+  }
+}
+
+@media only screen and (min-width: 1024px) {
+  #art1 {
+    font-size: 2rem;
+  }
+}
+
+#art2 {
+  padding-left: 11.5%;
+  padding-right: 50%;
+  margin: auto;
+  font-size: 2rem;
+}
+
+#art3 {
+  padding-left: 50%;
+  padding-right: 11.5%;
+  margin: auto;
+  font-size: 2rem;
+}
+
+#art4 {
+  padding-left: 11.5%;
+  padding-right: 50%;
+  margin: auto;
+  font-size: 2rem;
+}
+
+/* Los titulos de seccion son <h1>: se anulan los valores por defecto del
+   navegador para conservar exactamente el aspecto que tenia el <span>. */
+#art2 h1,
+#art3 h1,
+#art4 h1 {
+  margin: 0;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+.dark-mode #art1,
+.dark-mode #art2,
+.dark-mode #art3,
+.dark-mode #art4 {
+  color: var(--palette_text_white);
+}
+
+#art2 span,
+#art3 span,
+#art4 span {
+  color: var(--palette_text_black);
+  font-size: 4rem;
+  font-family: OxfordStreet;
+  font-weight: bold;
+}
+
+.dark-mode #art2 span,
+.dark-mode #art3 span,
+.dark-mode #art4 span {
+  color: var(--palette_dark_accent_main);
+}
+
+@media only screen and (max-width: 600px) {
+
+  #art2 span,
+  #art3 span,
+  #art4 span {
+    font-size: 48px;
+    margin-bottom: 100px;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+
+  #art2,
+  #art3,
+  #art4 {
+    padding-left: 5%;
+    padding-right: 5%;
+    font-size: 1rem;
+  }
+}
+
+/*Tablet Device*/
+@media only screen and (max-width: 1024px) {
+
+  #art2,
+  #art3,
+  #art4 {
+    padding-left: 8%;
+    padding-right: 8%;
+    font-size: 1.5rem;
+  }
+}
+
+@media only screen and (max-width: 1600px) {
+
+  #art2,
+  #art3,
+  #art4 {
+    font-size: 1.5rem;
+  }
+}
+
+#blockArt02,
+#blockArt03,
+#blockArt04 {
+  padding-top: 200px;
+  padding-bottom: 200px;
+  display: flex;
+  align-items: center;
+}
+
+@media only screen and (max-width: 600px) {
+
+  #blockArt02,
+  #blockArt03,
+  #blockArt04 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    flex-direction: column;
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+
+  #blockArt02,
+  #blockArt03,
+  #blockArt04 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    flex-direction: column;
+  }
+}
+
+#CanvasPerson,
+#CanvasServices,
+#CanvasContact {
+  width: 720px;
+  height: 720px;
+  display: flex;
+  position: absolute;
+  pointer-events: none;
+  touch-action: none;
+  align-items: center;
+  justify-content: center;
+}
+
+#CanvasPerson,
+#CanvasContact {
+  right: 0;
+  left: auto;
+  margin-right: 0;
+}
+
+#CanvasServices {
+  right: auto;
+  left: 0;
+  margin-left: 0;
+}
+
+@media only screen and (max-width: 600px) {
+
+  #CanvasPerson,
+  #CanvasServices,
+  #CanvasContact {
+    width: 90%;
+    height: auto;
+    aspect-ratio: 1;
+    position: relative;
+    right: auto;
+    margin: 0;
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+
+  #CanvasPerson,
+  #CanvasServices,
+  #CanvasContact {
+    width: 90%;
+    height: auto;
+    aspect-ratio: 1;
+    position: relative;
+    right: auto;
+    margin: 0;
+  }
+}
+
+@media only screen and (min-width: 1600px) {
+
+  #CanvasPerson,
+  #CanvasContact {
+    right: 0;
+    left: auto;
+    margin-right: 5%;
+  }
+
+  #CanvasServices {
+    right: auto;
+    left: 0;
+    margin-left: 5%;
+  }
+}
+
+/* Fix dark theme override after split */
+body.dark-mode {
+  background-color: var(--palette_dark_accent_two) !important;
+}

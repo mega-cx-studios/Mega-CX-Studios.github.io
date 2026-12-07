@@ -1,0 +1,1367 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t === "dark" || (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.classList.add("dark-mode");
+      }
+      if (localStorage.getItem("language") === "English") {
+        document.documentElement.lang = "en";
+      }
+    })();
+  </script>
+  <script>
+    // Loader safety net: if DOMContentLoaded never fires (hung resource), hide it anyway
+    setTimeout(function () {
+      var l = document.querySelector(".loader");
+      if (l && l.className.indexOf("hidden") === -1) l.className += " hidden";
+    }, 2000);
+  </script>
+  <meta id="theme-color-meta" name="theme-color" content="cccccc" data-light-color="#a7ffba">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <link rel="canonical" href="https://mega-cx-studios.github.io/gallery.html">
+  <!-- Schema local (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://mega-cx-studios.github.io/#business",
+          "name": "Mega CX Studios",
+          "alternateName": "JUANHDA CX",
+          "url": "https://mega-cx-studios.github.io/",
+          "logo": "https://mega-cx-studios.github.io/icons/favicon_home.png",
+          "image": "https://mega-cx-studios.github.io/src/mega_v4_notCX.webp",
+          "description": "Mega CX Studios crea visualización arquitectónica, visualización de producto 3D, modelado 3D, animación y recorridos virtuales 360 para estudios de arquitectura, constructoras, inmobiliarias y marcas.",
+          "telephone": "+57 322 4100616",
+          "email": "juan153v0@outlook.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Chinavita",
+            "addressRegion": "Boyacá",
+            "addressCountry": "CO"
+          },
+          "areaServed": [
+            { "@type": "City", "name": "Bogotá" },
+            { "@type": "AdministrativeArea", "name": "Boyacá" },
+            { "@type": "Country", "name": "Colombia" },
+            { "@type": "Place", "name": "América Latina" },
+            { "@type": "Place", "name": "Sudamérica" }
+          ],
+          "knowsLanguage": ["es", "en"],
+          "serviceType": [
+            "Visualización arquitectónica",
+            "Renders 3D",
+            "Visualización de producto 3D",
+            "Modelado 3D",
+            "Animación 3D",
+            "Recorridos virtuales 360",
+            "Diseño web",
+            "Edición de video"
+          ],
+          "founder": {
+            "@type": "Person",
+            "name": "Juan David Tovar Muñoz",
+            "alternateName": "JUANHDA CX",
+            "jobTitle": "3D Artist and Visualizer"
+          },
+          "sameAs": [
+            "https://megacx.artstation.com/",
+            "https://www.behance.net/juanhda-cx",
+            "https://www.linkedin.com/in/juan-david-tovar-munoz-3d/",
+            "https://www.linkedin.com/company/mega-cx-studios/",
+            "https://dribbble.com/MegaCX",
+            "https://www.instagram.com/mega.cx/",
+            "https://github.com/JUANHDA-CX"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://mega-cx-studios.github.io/#website",
+          "url": "https://mega-cx-studios.github.io/",
+          "name": "Mega CX Studios",
+          "inLanguage": ["es", "en"],
+          "publisher": { "@id": "https://mega-cx-studios.github.io/#business" }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://mega-cx-studios.github.io/gallery.html#webpage",
+          "url": "https://mega-cx-studios.github.io/gallery.html",
+          "name": "Servicios 3D de modelado, Render, Visualización Arquitectónica, Tours 360 VR, Portafolio | Mega CX Studios - Galería",
+          "isPartOf": { "@id": "https://mega-cx-studios.github.io/#website" },
+          "about": { "@id": "https://mega-cx-studios.github.io/#business" },
+          "inLanguage": "es"
+        }
+      ]
+    }
+  </script>
+  <meta name="description"
+    content="Explora el portafolio de Mega CX Studios: proyectos de diseño, modelado 3D, arte digital y más." />
+  <meta name="keywords"
+    content="Edición de Video, Edición de Fotos, Juegos, Películas, Diseño, Modelado 3D, Web, Programas, Software" />
+  <!-- Metaetiquetas - Open Graph -->
+  <meta property="og:title" content="Servicios 3D de modelado, Render, Visualización Arquitectónica, Tours 360 VR, Portafolio | Mega CX Studios - Galería" />
+  <meta property="og:description"
+    content="Mega CX Studios, servicios de diseño web, modelado 3D, edición de video y más. ¡Bienvenido!" />
+  <meta property="og:image" content="https://mega-cx-studios.github.io/src/mega_v4_notCX.webp" />
+  <meta property="og:url" content="https://mega-cx-studios.github.io/gallery.html" />
+  <meta name="author" content="Mega CX" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios 3D de modelado, Render, Visualización Arquitectónica, Tours 360 VR, Portafolio | Mega CX Studios - Galería</title>
+  <link rel="stylesheet" type="text/css" media="screen" href="styles.css?v=1.0" />
+  <link rel="stylesheet" type="text/css" media="screen" href="gallery.css?v=1.0" />
+  <link rel="icon" href="icons/favicon_gallery.png" type="image/png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://kit.fontawesome.com" crossorigin>
+  <script src="https://kit.fontawesome.com/ae03bf6f9c.js" crossorigin="anonymous" defer></script>
+  <script src="main.js?v=1.0" defer></script>
+  <script src="menuMobile.js" defer></script>
+  <!--GSAP-->
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/SplitText.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/TextPlugin.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/ScrollSmoother.min.js" defer></script>
+  <script src="anim.js" defer></script>
+
+  <!--Paneo & zoom Gallery-->
+  <script>
+    // El visor vive FUERA de #smooth-wrapper: ScrollSmoother transforma el
+    // contenido y eso rompe position:fixed. Al estar fuera, el visor funciona
+    // sin matar ni recrear ScrollSmoother (evita el salto de scroll del
+    // kill/create y la reinicialización de los ScrollTriggers).
+    document.addEventListener("DOMContentLoaded", function () {
+      const galleryExpand = document.getElementById("galleryExpand");
+      const zoomInBtn = document.getElementById("galleryZOOMinBtn");
+      const zoomOutBtn = document.getElementById("galleryZOOMoutBtn");
+      const resetBtn = document.getElementById("galleryRESETzBtn");
+      const galleryExpandBtn = document.getElementById("galleryExpandBtn");
+      const galleryExpandController = document.getElementById("galleryExpandController");
+      const galleryExpandBackground = document.getElementById("galleryExpandBackground");
+      const gridItems = document.querySelectorAll(".grid-item");
+      const Fbutton = document.getElementById("Fbutton");
+
+      let scale = 1;
+      let originX = 0;
+      let originY = 0;
+      const minScale = 1; // Valor mínimo de escala (tamaño original)
+      const maxScale = 5;
+
+      function updateTransform() {
+        // Clamp del pan: la imagen nunca puede dejar de cubrir el marco.
+        // El translate(ox,oy) se aplica antes del scale (se multiplica por él),
+        // así que el límite es w*(s-1)/(2s); con s=1 no hay pan permitido.
+        const w = galleryExpand.offsetWidth;
+        const h = galleryExpand.offsetHeight;
+        const maxX = (w * (scale - 1)) / (2 * scale);
+        const maxY = (h * (scale - 1)) / (2 * scale);
+        originX = Math.max(-maxX, Math.min(maxX, originX));
+        originY = Math.max(-maxY, Math.min(maxY, originY));
+        galleryExpand.style.transform = `translate(-50%, 0%) scale(${scale}) translate(${originX}px, ${originY}px)`;
+        galleryExpand.style.transformOrigin = "center";
+      }
+
+      // Zoom suavizado: la rueda/botones mueven un objetivo y un loop RAF
+      // interpola scale/origin hacia él (~250ms). El clamp de updateTransform
+      // se aplica en cada frame, así la imagen siempre cubre el marco.
+      let targetScale = scale;
+      let targetOriginX = 0;
+      let targetOriginY = 0;
+      let zoomGesture = null; // gesto activo: { s0, ox0, oy0, ax, ay } para el ancla exacta
+      let zoomRafId = null;
+      let zoomLastTime = null;
+      const ZOOM_TAU = 83; // ms: alcanza ~95% del camino en ~250ms
+
+      function zoomAnimationFrame(now) {
+        if (zoomLastTime === null) zoomLastTime = now;
+        const dt = Math.min(64, now - zoomLastTime);
+        zoomLastTime = now;
+        const f = 1 - Math.exp(-dt / ZOOM_TAU);
+        scale += (targetScale - scale) * f;
+        if (zoomGesture) {
+          // Ancla exacta al cursor: con pos(p) = K + s*(p - c + o), mantener
+          // p fijo en pantalla exige o = (s0/s)*(o0 + A) - A, con A = p0 - c.
+          const g = zoomGesture;
+          originX = (g.s0 / scale) * (g.ax + g.ox0) - g.ax;
+          originY = (g.s0 / scale) * (g.ay + g.oy0) - g.ay;
+        } else {
+          originX += (targetOriginX - originX) * f;
+          originY += (targetOriginY - originY) * f;
+        }
+        updateTransform();
+        if (Math.abs(targetScale - scale) < 0.001) {
+          scale = targetScale;
+          if (zoomGesture) {
+            const g = zoomGesture;
+            originX = (g.s0 / scale) * (g.ax + g.ox0) - g.ax;
+            originY = (g.s0 / scale) * (g.ay + g.oy0) - g.ay;
+          } else {
+            originX = targetOriginX;
+            originY = targetOriginY;
+          }
+          updateTransform();
+          zoomRafId = null;
+          zoomLastTime = null;
+          zoomGesture = null;
+          return;
+        }
+        zoomRafId = requestAnimationFrame(zoomAnimationFrame);
+      }
+
+      function startZoomAnimation() {
+        if (zoomRafId === null) {
+          zoomLastTime = null;
+          zoomRafId = requestAnimationFrame(zoomAnimationFrame);
+        }
+      }
+
+      // Sincroniza objetivos con el estado actual y corta la animación
+      // (se usa al empezar a arrastrar, hacer pinch o cerrar el visor).
+      function cancelZoomAnimation() {
+        if (zoomRafId !== null) {
+          cancelAnimationFrame(zoomRafId);
+          zoomRafId = null;
+          zoomLastTime = null;
+        }
+        zoomGesture = null;
+        targetScale = scale;
+        targetOriginX = originX;
+        targetOriginY = originY;
+      }
+
+      function animateZoomTo(nextTargetScale, anchorX, anchorY) {
+        nextTargetScale = Math.min(maxScale, Math.max(minScale, nextTargetScale));
+        if (nextTargetScale === targetScale && !zoomGesture) return;
+        targetScale = nextTargetScale;
+        if (anchorX !== undefined && anchorX !== null) {
+          // Ancla: fracción de contenido bajo el cursor, en coords locales centradas
+          const rect = galleryExpand.getBoundingClientRect();
+          const fx = (anchorX - rect.left) / rect.width - 0.5;
+          const fy = (anchorY - rect.top) / rect.height - 0.5;
+          zoomGesture = {
+            s0: scale,
+            ox0: originX,
+            oy0: originY,
+            ax: galleryExpand.offsetWidth * fx,
+            ay: galleryExpand.offsetHeight * fy
+          };
+        } else {
+          zoomGesture = null;
+        }
+        if (targetScale <= minScale) {
+          // Al llegar a 1x el recentrado manda: origen objetivo en 0
+          targetOriginX = 0;
+          targetOriginY = 0;
+          zoomGesture = null;
+        }
+        startZoomAnimation();
+      }
+
+      gridItems.forEach((item) => {
+        item.addEventListener("click", function () {
+          galleryExpand.src = this.src;
+          document.dispatchEvent(new CustomEvent("viewerOpen", { detail: { item: this } }));
+          galleryExpandController.style.display = "flex";
+          document.body.style.overflow = "hidden";
+          Fbutton.style.display = "none";
+          scale = minScale;
+          originX = 0;
+          originY = 0;
+          targetScale = minScale;
+          targetOriginX = 0;
+          targetOriginY = 0;
+          cancelZoomAnimation();
+          updateTransform();
+        });
+      });
+
+      galleryExpandBtn.addEventListener("click", function () {
+        cancelZoomAnimation();
+        galleryExpandController.style.display = "none";
+        document.body.style.overflow = "";
+        const cursorAnim = document.querySelector(".cursor-circle");
+        if (cursorAnim) cursorAnim.style.display = "";
+        document.dispatchEvent(new CustomEvent("viewerClose"));
+        if (window.pageYOffset > 300) {
+          Fbutton.style.display = "block";
+        }
+        document.querySelectorAll('.grid-item').forEach((gridItem) => {
+          gridItem.classList.add('imgGhover');
+        });
+        window.dispatchEvent(new Event("scroll"));
+      });
+
+      // Cerrar con Escape o clic en el fondo oscuro
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && galleryExpandController.style.display === "flex") {
+          galleryExpandBtn.click();
+        }
+      });
+
+      galleryExpandBackground.addEventListener("click", function () {
+        if (galleryExpandController.style.display === "flex") {
+          galleryExpandBtn.click();
+        }
+      });
+
+      zoomInBtn.addEventListener("click", function () {
+        animateZoomTo(targetScale * 1.2);
+      });
+
+      zoomOutBtn.addEventListener("click", function () {
+        animateZoomTo(targetScale / 1.2);
+      });
+
+      resetBtn.addEventListener("click", function () {
+        animateZoomTo(minScale);
+      });
+
+      // Paneo
+      let isDragging = false;
+      let startX, startY;
+      let grabOriginX, grabOriginY;
+
+      galleryExpand.addEventListener("mousedown", function (event) {
+        event.stopPropagation();
+        event.preventDefault();
+        cancelZoomAnimation();
+        isDragging = true;
+        grabOriginX = originX;
+        grabOriginY = originY;
+        startX = event.clientX;
+        startY = event.clientY;
+        galleryExpand.style.cursor = 'grabbing';
+      });
+
+      document.addEventListener("mousemove", function (event) {
+        if (isDragging) {
+          // El translate(ox,oy) va dentro del scale: el desplazamiento visual
+          // es s*origin, así que el delta del cursor se divide por scale
+          // para que la imagen siga al cursor 1:1.
+          originX = grabOriginX + (event.clientX - startX) / scale;
+          originY = grabOriginY + (event.clientY - startY) / scale;
+          updateTransform();
+        }
+      });
+
+      document.addEventListener("mouseup", function () {
+        isDragging = false;
+        galleryExpand.style.cursor = 'grab';
+      });
+
+      // Eventos de touch para paneo
+      galleryExpand.addEventListener("touchstart", function (event) {
+        event.stopPropagation();
+        event.preventDefault();
+        cancelZoomAnimation();
+        if (event.touches.length === 1) {
+          isDragging = true;
+          grabOriginX = originX;
+          grabOriginY = originY;
+          startX = event.touches[0].clientX;
+          startY = event.touches[0].clientY;
+          galleryExpand.style.cursor = 'grabbing';
+        }
+      });
+
+      document.addEventListener("touchmove", function (event) {
+        if (isDragging && event.touches.length === 1) {
+          originX = grabOriginX + (event.touches[0].clientX - startX) / scale;
+          originY = grabOriginY + (event.touches[0].clientY - startY) / scale;
+          updateTransform();
+        }
+      });
+
+      document.addEventListener("touchend", function () {
+        isDragging = false;
+        galleryExpand.style.cursor = 'grab';
+      });
+
+
+      // Zoom con la rueda del mouse: exponencial, anclado al cursor y suavizado.
+      // Solo mueve el objetivo; el loop RAF interpola hacia él (~250ms).
+      galleryExpand.addEventListener("wheel", function (event) {
+        event.preventDefault();
+        let deltaY = event.deltaY;
+        if (event.deltaMode === 1) deltaY *= 16; // líneas -> píxeles
+        else if (event.deltaMode === 2) deltaY *= 100; // páginas -> píxeles
+        animateZoomTo(
+          targetScale * Math.exp(deltaY * -0.0015),
+          event.clientX,
+          event.clientY
+        );
+      });
+
+      // Zoom con gesto de pellizco en pantallas táctiles
+      let initialDistance = null;
+      galleryExpand.addEventListener("touchmove", function (event) {
+        if (event.touches.length === 2) {
+          event.preventDefault();
+          const touch1 = event.touches[0];
+          const touch2 = event.touches[1];
+          const currentDistance = Math.hypot(touch2.pageX - touch1.pageX, touch2.pageY - touch1.pageY);
+
+          if (initialDistance) {
+            scale *= currentDistance / initialDistance;
+            scale = Math.min(Math.max(minScale, scale), maxScale);
+            updateTransform();
+            // El pinch manda: sincroniza objetivos con el estado actual
+            targetScale = scale;
+            targetOriginX = originX;
+            targetOriginY = originY;
+          }
+
+          initialDistance = currentDistance;
+        }
+      });
+
+      galleryExpand.addEventListener("touchend", function (event) {
+        if (event.touches.length < 2) {
+          initialDistance = null;
+        }
+      });
+
+
+    });
+  </script>
+
+
+  <!--Lazzy Gallery2-->
+  <script>
+    document.addEventListener("galleryDataReady", function () {
+      //console.log("[LazyGallery] Iniciando secuencia…");
+
+      const images = Array.from(document.querySelectorAll("img.grid-item"));
+      //console.log("[LazyGallery] Imágenes encontradas:", images.length);
+
+      const hasLoadedBefore = sessionStorage.getItem("imagesLoaded") === "true";
+
+      if (hasLoadedBefore) {
+        // Segunda visita: los reales ya están en caché, asignar directo
+        images.forEach(el => {
+          const realSrc = el.getAttribute("data-src");
+          if (realSrc) el.src = realSrc;
+        });
+        return;
+      }
+
+      let index = 0;
+
+      function loadNext() {
+        if (index >= images.length) {
+          //console.log("[LazyGallery] Terminó la secuencia.");
+          sessionStorage.setItem("imagesLoaded", "true");
+          return;
+        }
+
+        const el = images[index];
+        const realSrc = el.getAttribute("data-src");
+
+        // Si no hay data-src, sigue sin bloquear
+        if (!realSrc) {
+          index++;
+          setTimeout(loadNext, 0);
+          return;
+        }
+
+        // Preload: mantener placeholder (src actual) hasta que esté lista
+        const preload = new Image();
+        preload.decoding = "async";
+        preload.onload = () => {
+          // Ceder un microturno al event loop para que el navegador pinte antes del swap
+          setTimeout(() => {
+            el.src = realSrc; // reemplaza el placeholder
+            el.classList.add("loaded");
+            //console.log(`[LazyGallery] #${index} → reemplazado: ${realSrc}`);
+            index++;
+            setTimeout(loadNext, 0);
+          }, 0);
+        };
+        preload.onerror = () => {
+          console.warn(`[LazyGallery] #${index} error: ${realSrc}. Continúo.`);
+          index++;
+          setTimeout(loadNext, 0);
+        };
+
+        // Timeout defensivo por si onload nunca llega
+        const timeoutMs = 12000;
+        const timer = setTimeout(() => {
+          console.warn(`[LazyGallery] #${index} timeout (${timeoutMs}ms): ${realSrc}. Forzando avance.`);
+          index++;
+          setTimeout(loadNext, 0);
+        }, timeoutMs);
+
+        preload.onload = ((orig) => (...args) => {
+          clearTimeout(timer);
+          orig(...args);
+        })(preload.onload);
+
+        preload.onerror = ((orig) => (...args) => {
+          clearTimeout(timer);
+          orig(...args);
+        })(preload.onerror);
+
+        // Iniciar carga en memoria
+        preload.src = realSrc;
+      }
+
+      // Arrancar sin bloquear el primer render
+      setTimeout(loadNext, 0);
+    });
+  </script>
+
+
+  <!--Gallery Visor Alternatives-->
+  <script>
+    document.addEventListener("DOMContentLoaded", async function () {
+      try {
+        const response = await fetch("gallery-database.json");
+        const galleryData = await response.json();
+
+        const gridItems = document.querySelectorAll("img.grid-item.imgGhover");
+        const galleryExpand = document.getElementById("galleryExpand");
+        const thumbnailsContainer = document.querySelector(".thumbnails-BTN");
+        const cursorAnim = document.querySelector(".cursor-circle");
+
+        let currentImageCode = null;
+        let switchRequestId = 0;
+        const VIEWER_PLACEHOLDER = "data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==";
+
+        // Poblar data-src y alt para el grid
+        gridItems.forEach((item, i) => {
+          const codeId = item.getAttribute("code-id");
+          const dataObj = galleryData.find(obj => obj[codeId]);
+          if (!dataObj) {
+            console.warn(`[Visor] No hay datos para code-id=${codeId} (#${i})`);
+            return;
+          }
+          const codeData = dataObj[codeId];
+          const thumbLow = codeData["thumbnail-item"]["thumbnail-src-01"];
+          if (thumbLow) item.setAttribute("data-src", thumbLow);
+
+          const title = codeData?.["info-t"]?.title;
+          if (title) {
+            item.setAttribute("alt", title);
+            const hoverWrap = item.closest(".hover-wrap");
+            const imgThover = hoverWrap ? hoverWrap.querySelector(".imgThover") : null;
+            if (imgThover) imgThover.setAttribute("data-title", title);
+          }
+        });
+
+        // Avisar al lazy que ya hay data-src en el DOM
+        document.dispatchEvent(new Event("galleryDataReady"));
+        //console.log("[Visor] Disparado galleryDataReady");
+
+        // ---- Lógica del visor (clic en cada card) ----
+        function createThumbnailButtons(codeData) {
+          thumbnailsContainer.innerHTML = "";
+          const fullImgVariants = codeData["full-img"];
+          const variantCount = Object.keys(fullImgVariants).length;
+
+          if (variantCount <= 1) {
+            thumbnailsContainer.style.display = "none";
+            return;
+          }
+          thumbnailsContainer.style.display = "flex";
+
+          for (let i = 1; i <= variantCount; i++) {
+            const btnNumber = i.toString().padStart(2, "0");
+            const btn = document.createElement("div");
+            btn.className = `img-thumbnail-${btnNumber}`;
+            btn.addEventListener("click", () => {
+              switchImage(currentImageCode, btnNumber);
+            });
+            thumbnailsContainer.appendChild(btn);
+          }
+          const firstBtn = thumbnailsContainer.firstChild;
+          if (firstBtn) firstBtn.classList.add("active");
+        }
+
+        function switchImage(codeId, thumbnailNumber) {
+          const dataObj = galleryData.find(obj => obj[codeId]);
+          if (!dataObj) return; // guard: código sin datos
+          const codeData = dataObj[codeId];
+          const lowResSrc = codeData["thumbnail-item"]?.[`thumbnail-src-${thumbnailNumber}`];
+          const highResSrc = codeData["full-img"]?.[`thumbnail-src-${thumbnailNumber}`];
+          if (!lowResSrc || !highResSrc) return; // guard: variante incompleta
+
+          document.querySelectorAll(".thumbnails-BTN div").forEach(btn => btn.classList.remove("active"));
+          const activeBtn = document.querySelector(`.img-thumbnail-${thumbnailNumber}`);
+          if (activeBtn) activeBtn.classList.add("active");
+
+          const title = codeData?.["info-t"]?.title;
+          if (title) galleryExpand.alt = title;
+
+          const reqId = ++switchRequestId; // ignora onload de pedidos anteriores
+
+          const applyLow = () => {
+            if (reqId !== switchRequestId) return;
+            galleryExpand.src = lowResSrc;
+            const imgPreload = new Image();
+            imgPreload.decoding = "async";
+            imgPreload.onload = () => {
+              if (reqId !== switchRequestId) return;
+              galleryExpand.src = highResSrc;
+            };
+            imgPreload.src = highResSrc;
+          };
+
+          // Si el low-res ya está visible (apertura), saltar el placeholder
+          if (galleryExpand.src === lowResSrc) {
+            applyLow();
+            return;
+          }
+          galleryExpand.src = VIEWER_PLACEHOLDER;
+          const imgLow = new Image();
+          imgLow.decoding = "async";
+          imgLow.onload = applyLow;
+          imgLow.onerror = () => {
+            if (reqId === switchRequestId) galleryExpand.src = highResSrc;
+          };
+          imgLow.src = lowResSrc;
+        }
+
+        document.addEventListener("viewerOpen", function (e) {
+          const codeId = e.detail.item.getAttribute("code-id");
+          const dataObj = galleryData.find(obj => obj[codeId]);
+          if (!codeId || !dataObj) return;
+
+          currentImageCode = codeId;
+          const codeData = dataObj[codeId];
+          createThumbnailButtons(codeData);
+
+          // Precargar variantes de baja resolución (no bloquea el visor)
+          Object.values(codeData["thumbnail-item"]).forEach(url => {
+            const img = new Image();
+            img.decoding = "async";
+            img.src = url;
+          });
+
+          // La grilla ya mostró la low-res: encadenar el swap a full-res sin placeholder
+          const lowFirst = codeData["thumbnail-item"]?.["thumbnail-src-01"];
+          if (lowFirst) galleryExpand.src = lowFirst;
+          switchImage(codeId, "01");
+          cursorAnim.style.display = "none";
+        });
+
+        document.addEventListener("viewerClose", function () {
+          cursorAnim.style.display = "";
+          currentImageCode = null;
+        });
+      } catch (e) {
+        console.error("[Visor] Error cargando gallery-database.json:", e);
+        // Aun así dispara el evento para que el lazy no quede esperando
+        document.dispatchEvent(new Event("galleryDataReady"));
+      }
+    });
+  </script>
+  <!-- Seasonal effects (0 = off, 1 = Halloween, 2 = Christmas): see effects.js -->
+  <script src="effects.js" defer></script>
+
+</head>
+
+<body class="palette_three">
+  <script>
+    // Anti-FOUC: copia el tema al body antes del primer paint (body.dark-mode)
+    if (document.documentElement.classList.contains("dark-mode")) {
+      document.body.classList.add("dark-mode");
+    }
+  </script>
+  <div id="scroll"></div>
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+      <header>
+        <!--Menu Desktop-->
+        <div class="Nav-Container HomeGnavDesktop ">
+          <div class="Nav-Component backdrop palette_three">
+            <nav class="Nav-PrimaryH">
+              <ul>
+                <li>
+                  <a href="index.html" class="audioclick">
+                    <i class="fa-solid fa-house"></i>
+                    <span class="menu-spanish">Inicio</span>
+                    <span class="menu-english">Home</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="services.html" class="audioclick">
+                    <i class="fa-solid fa-user-gear"></i>
+                    <span class="menu-spanish">Servicios</span>
+                    <span class="menu-english">Services</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="gallery.html" class="audioclick">
+                    <i class="fa-solid fa-images"></i>
+                    <span class="menu-spanish">Galería</span>
+                    <span class="menu-english">Gallery</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="contact.html" class="audioclick">
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                    <span class="menu-spanish">Contacto</span>
+                    <span class="menu-english">Contact</span>
+                  </a>
+                </li>
+              </ul>
+            </nav>
+            <div class="menu-banner">
+              <img src="src/mega_v4_notCX.webp" alt="MEGA CX Logo">
+              <span>MEGA CX STUDIOS</span>
+            </div>
+          </div>
+        </div>
+
+        <!--Menu Mobile-->
+        <div role="navigation" class="menuMobile">
+          <!-- Contenedor superior fijo -->
+          <div class="header-mobile palette_three">
+            <div class="menu-banner">
+              <img src="src/mega_v4_notCX.webp" alt="MEGA CX Logo">
+              <span>MEGA CX STUDIOS</span>
+            </div>
+
+            <!-- Botón hamburguesa -->
+            <button id="menuToggle" class="hamburger-btn buzz audioclick">
+              <span class="line top"></span>
+              <span class="line middle"></span>
+              <span class="line bottom"></span>
+            </button>
+          </div>
+          <!-- Menú móvil -->
+          <nav id="mobileMenu" class="mobile-menu palette_three">
+            <div class="menu-content">
+              <ul id="menuMobile">
+                <li>
+                  <a href="index.html" class="spanish buzz audioclick">
+                    <i class="fa-solid fa-house"></i>
+                    Inicio</a>
+                  <a href="index.html" class="english buzz audioclick">
+                    <i class="fa-solid fa-house"></i>
+                    Home
+                  </a>
+                </li>
+                <li>
+                  <a href="services.html" class="spanish buzz audioclick">
+                    <i class="fa-solid fa-user-gear"></i>
+                    Servicios</a>
+                  <a href="services.html" class="english buzz audioclick">
+                    <i class="fa-solid fa-user-gear"></i>
+                    Services</a>
+                </li>
+                <li>
+                  <a href="gallery.html" class="spanish buzz audioclick">
+                    <i class="fa-solid fa-images"></i>
+                    Galería</a>
+                  <a href="gallery.html" class="english buzz audioclick">
+                    <i class="fa-solid fa-images"></i>
+                    Gallery</a>
+                </li>
+                <li>
+                  <a href="contact.html" class="spanish buzz audioclick">
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                    Contacto</a>
+                  <a href="contact.html" class="english buzz audioclick">
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                    Contact</a>
+                </li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <h1 class="MainH1">
+          <span class="spanish">PORTAFOLIO DE PROYECTOS 3D</span>
+          <span class="english">3D PROJECTS PORTFOLIO</span>
+        </h1>
+
+        <section id="textGallery">
+          <article>
+            <h2 class="spanish">私 Sobre Mi.</h2>
+            <h2 class="english">私 About Me.</h2>
+            <br>
+            <p class="spanish">
+              Soy un Artista 3D freelance con experiencia en la creación de productos, arquitectura y assets para
+              videojuegos y escenas digitales. Mi trabajo combina técnica y creatividad, utilizando herramientas como
+              Cinema 4D, Blender, ZBrush, V-Ray y Substance para dar vida a proyectos visuales de alta calidad.
+              <br><br>
+              En esta galería encontrarás una selección unificada de mis trabajos más recientes, que reflejan mi
+              compromiso con la excelencia y la innovación en cada pieza.
+            </p>
+            <p class="english">
+              I am a freelance 3D artist with experience in creating products, architecture, and assets for video games
+              and digital scenes. My work combines technique and creativity, using tools such as Cinema 4D, Blender,
+              ZBrush, V-Ray, and Substance to bring high-quality visual projects to life.
+              <br><br>
+              In this gallery, you will find a unified selection of my most recent work, reflecting my commitment to
+              excellence and innovation in every piece.
+            </p>
+          </article>
+        </section>
+
+        <div class="grid-container audioclick">
+
+          <!--Lautaro Condominium-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-304"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Lautaro Condominium-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-785"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Living Space Studio-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-255"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Azure Dawn-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-430"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Oh! Oh! Oreo - POP-UP Stand-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-808"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Fractal Alligator Handbag-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-845"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Eclectic Cuisine-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-283"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Ope Character-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-747"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--KAWA Grape Coralrose-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-297"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--ZAGA SELVAGGIO-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-831"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Interior Furniture PROPS - VOL.1-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-709"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+          <!--Silver Clay-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-658"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+          <!--Rode Tulp Hotel-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-704"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+          <!--Keyboard Ichigo Cream-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-887"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+          <!--Yureka Mignon Specialita-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-021"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+          <!--Woody Snow Bedroom-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-060"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+          <!--Kea Charlotte Apartment-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-436"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+          <!--Pipeline Hammer Handmade-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-008"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+          <!--Cosmograph Daytona Mega Edition-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-043"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+          <!--Cherry House-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-875"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Fairfield Breeze Wood-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-160"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Hydrogen Yawarakai Hana-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-045"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Condensed Stylized Twilight Sea-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-543"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Counterposition Interior Bedroom-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-302"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Mégalomanie - AMBRE D’HIVER-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-147"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Bombastic Hug-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-660"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+          <!--Italian Restaurant, A Culinary Journey-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-748"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Soda Fresh-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-986"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Telescope Mega Star U-01-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-746"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Red Formation-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-631"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Tree Fallen - [Type: Willow]-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-205"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Aisle in The DEPTHS-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-983"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--House Bluebright-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-851"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Fennec Weapon - [KRISS Vector]-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-623"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Mushroom Iridescence-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-290"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Summer Camp-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-017"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+          <!--Turntable vintage-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-023"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Kitchen Interior-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-441"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Ancient armored medieval shield-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-016"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Antique Lamp-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-274"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Warm Audio WA-47 (MCX)-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-259"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Rebot_003-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-068"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--TreeMix-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-041"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Flowery sofa-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-003"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Ancient ax with a medieval and fantastic style-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-256"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Electric Guitar Re-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-458"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+          <!--The Misty Altar-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-899"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Crystal Snowball 21-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-033"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--The Ring of foundation-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-699"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Ancient golden compass-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-742"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Planet Decima-9-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-236"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Pepper and salt-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-452"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Main Row-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-401"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Droid-12-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-062"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Diamond>-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-096"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Minigun-Machine-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-091"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+          <!--Christmas Tree-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-864"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Wind Power Plant-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-466"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Miwom Pavilion-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-637"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Ball Soccer-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-054"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Teddy's playroom-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-038"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Retro Sci-Fi Weapon-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-664"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Ship in port-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-485"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--A light of hope-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-141"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Gingerbread House-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-332"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Pumpkin in the dark-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-306"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+          <!--Japanese Entrance-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-566"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Segment-Camera-CX-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-722"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Bathroom Gold-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-364"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Environment Cabin Poly-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-261"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Skinned Heart-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-963"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+          <!--Coffee House at dusk-->
+          <span class="hover-wrap">
+            <img class="grid-item imgGhover" code-id="code-922"
+              src="data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvB8ABEAcQERGIiP4HAA==" alt="" />
+            <div class="imgThover"></div>
+          </span>
+
+        </div>
+
+
+      </main>
+
+
+      <footer>
+        <div id="footerCont">
+          <div id="footerbtn">
+            <label class="switch">
+              <input id="myButton" class="audioclick" onclick="myFunction()" type="checkbox" title="theme" checked />
+              <span class="sliderSwitch lightthree buzz"></span>
+            </label>
+            <div id="language-switch-button"></div>
+          </div>
+          <br /><br />
+          <p class="spanish">Todos los derechos reservados ©2026 [MMXXVI]</p>
+          <p class="english">All rights reserved ©2026 [MMXXVI]</p>
+          <br />
+          <p class="spanish">Creado por JUANHDA CX.</p>
+          <p class="english">Created by JUANHDA CX.</p>
+          <br />
+          <p class="spanish">Versión 3.6</p>
+          <p class="english">Version 1.0</p>
+          <br />
+          <p><a href="mailto:juan153v0@outlook.com" class="audioclick palette_one">Juan153v0@outlook.com</a></p>
+          <p></p>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <div id="galleryExpandController">
+    <div id="galleryExpandBackground"></div>
+    <div class="hiddenC"><img id="galleryExpand" /></div>
+
+    <div class="thumbnails-BTN">
+    </div>
+
+    <div id="galleryControls">
+      <div id="galleryExpandBtn" class="audioclick">
+        <i class="fa-solid fa-plus"></i>
+      </div>
+      <div id="galleryZOOMoutBtn" class="audioclick">
+        <i class="fa-solid fa-magnifying-glass-minus"></i>
+      </div>
+      <div id="galleryZOOMinBtn" class="audioclick">
+        <i class="fa-solid fa-magnifying-glass-plus"></i>
+      </div>
+      <div id="galleryRESETzBtn" class="audioclick">
+        <i class="fa-solid fa-rotate-right"></i>
+      </div>
+    </div>
+  </div>
+
+  <button id="Fbutton" class="audioclick" type="button" title="btn"><img alt="arrowup" id="arrowup"
+      src="icons/arrow_to_up.svg" /></button>
+
+  <div class="cursor-circle"></div>
+  <div class="loader"></div>
+
+</body>
+
+
+
+</html>

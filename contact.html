@@ -1,0 +1,512 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t === "dark" || (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.classList.add("dark-mode");
+      }
+      if (localStorage.getItem("language") === "English") {
+        document.documentElement.lang = "en";
+      }
+    })();
+  </script>
+  <script>
+    // Loader safety net: if DOMContentLoaded never fires (hung resource), hide it anyway
+    setTimeout(function () {
+      var l = document.querySelector(".loader");
+      if (l && l.className.indexOf("hidden") === -1) l.className += " hidden";
+    }, 2000);
+  </script>
+  <meta id="theme-color-meta" name="theme-color" content="cccccc" data-light-color="#ffdd80">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <link rel="canonical" href="https://mega-cx-studios.github.io/contact.html">
+  <!-- Schema local (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://mega-cx-studios.github.io/#business",
+          "name": "Mega CX Studios",
+          "alternateName": "JUANHDA CX",
+          "url": "https://mega-cx-studios.github.io/",
+          "logo": "https://mega-cx-studios.github.io/icons/favicon_home.png",
+          "image": "https://mega-cx-studios.github.io/src/mega_v4_notCX.webp",
+          "description": "Mega CX Studios crea visualización arquitectónica, visualización de producto 3D, modelado 3D, animación y recorridos virtuales 360 para estudios de arquitectura, constructoras, inmobiliarias y marcas.",
+          "telephone": "+57 322 4100616",
+          "email": "juan153v0@outlook.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Chinavita",
+            "addressRegion": "Boyacá",
+            "addressCountry": "CO"
+          },
+          "areaServed": [
+            { "@type": "City", "name": "Bogotá" },
+            { "@type": "AdministrativeArea", "name": "Boyacá" },
+            { "@type": "Country", "name": "Colombia" },
+            { "@type": "Place", "name": "América Latina" },
+            { "@type": "Place", "name": "Sudamérica" }
+          ],
+          "knowsLanguage": ["es", "en"],
+          "serviceType": [
+            "Visualización arquitectónica",
+            "Renders 3D",
+            "Visualización de producto 3D",
+            "Modelado 3D",
+            "Animación 3D",
+            "Recorridos virtuales 360",
+            "Diseño web",
+            "Edición de video"
+          ],
+          "founder": {
+            "@type": "Person",
+            "name": "Juan David Tovar Muñoz",
+            "alternateName": "JUANHDA CX",
+            "jobTitle": "3D Artist and Visualizer"
+          },
+          "sameAs": [
+            "https://megacx.artstation.com/",
+            "https://www.behance.net/juanhda-cx",
+            "https://www.linkedin.com/in/juan-david-tovar-munoz-3d/",
+            "https://www.linkedin.com/company/mega-cx-studios/",
+            "https://dribbble.com/MegaCX",
+            "https://www.instagram.com/mega.cx/",
+            "https://github.com/JUANHDA-CX"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://mega-cx-studios.github.io/#website",
+          "url": "https://mega-cx-studios.github.io/",
+          "name": "Mega CX Studios",
+          "inLanguage": ["es", "en"],
+          "publisher": { "@id": "https://mega-cx-studios.github.io/#business" }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://mega-cx-studios.github.io/contact.html#webpage",
+          "url": "https://mega-cx-studios.github.io/contact.html",
+          "name": "Servicios 3D de modelado, Render, Visualización Arquitectónica, Tours 360 VR | Mega CX Studios - Contacto",
+          "isPartOf": { "@id": "https://mega-cx-studios.github.io/#website" },
+          "about": { "@id": "https://mega-cx-studios.github.io/#business" },
+          "inLanguage": "es"
+        }
+      ]
+    }
+  </script>
+  <meta name="description"
+    content="Contacta con Mega CX Studios para tus proyectos de diseño web, modelado 3D y edición audiovisual." />
+  <meta name="keywords"
+    content="Edición de Video, Edición de Fotos, Juegos, Películas, Diseño, Modelado 3D, Web, Programas, Software" />
+  <!-- Metaetiquetas - Open Graph -->
+  <meta property="og:title" content="Servicios 3D de modelado, Render, Visualización Arquitectónica, Tours 360 VR | Mega CX Studios - Contacto" />
+  <meta property="og:description"
+    content="Mega CX Studios, servicios de diseño web, modelado 3D, edición de video y más. ¡Bienvenido!" />
+  <meta property="og:image" content="https://mega-cx-studios.github.io/src/mega_v4_notCX.webp" />
+  <meta property="og:url" content="https://mega-cx-studios.github.io/contact.html" />
+  <meta name="author" content="Mega CX" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios 3D de modelado, Render, Visualización Arquitectónica, Tours 360 VR | Mega CX Studios - Contacto</title>
+  <link rel="stylesheet" type="text/css" media="screen" href="styles.css?v=1.0" />
+  <link rel="stylesheet" type="text/css" media="screen" href="contact.css?v=1.0" />
+  <link rel="icon" href="icons/favicon_contact.png" type="image/png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://kit.fontawesome.com" crossorigin>
+  <script src="https://kit.fontawesome.com/ae03bf6f9c.js" crossorigin="anonymous" defer></script>
+  <script src="main.js?v=1.0" defer></script>
+  <script src="menuMobile.js" defer></script>
+  <!--GSAP-->
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/SplitText.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/TextPlugin.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap/dist/ScrollSmoother.min.js" defer></script>
+  <script src="anim.js" defer></script>
+
+  <!--RIVE-->
+  <script src="https://cdn.jsdelivr.net/npm/@rive-app/canvas/rive.min.js" defer></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", (event) => {
+      if (typeof rive === "undefined") return; // CDN caída: no animar la nave
+      const riveLoop = new rive.Rive({
+        src: "src/RIVE_SendToSpace.riv",
+        canvas: document.getElementById("DOC"),
+        autoplay: true,
+        //animations: "idle",
+        artboard: "ArtboardMain",
+        stateMachines: "StateMachineMain",
+        onLoad: () => {
+          riveLoop.resizeDrawingSurfaceToCanvas();
+          riveLoop.play();
+        },
+      });
+    });
+  </script>
+  <!--E-MAIL
+  <script src="https://smtpjs.com/v3/smtp.js"></script>-->
+
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script type="text/javascript">
+    document.addEventListener("DOMContentLoaded", () => {
+      emailjs.init({
+        publicKey: "2pgIbgTur_EMnuB0G",
+      });
+
+      const form = document.getElementById("contact-form");
+      const popAlert = document.getElementById("POPAlert");
+      const closeBtn = document.getElementById("POPAlertClosed");
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault(); // Evita el envío tradicional y la redirección
+
+        emailjs.sendForm('service_h8keixo', 'template_p6c2tcz', '#contact-form').then(
+          (response) => {
+            console.log('SUCCESS!', response.status, response.text);
+
+            // Mostrar el popup
+            popAlert.style.display = "flex";
+            popAlert.classList.add("active");
+            document.body.style.overflow = "hidden";
+
+            // Ocultar automáticamente después de 5 segundos
+            setTimeout(() => {
+              popAlert.classList.remove("active");
+              popAlert.style.display = "none";
+              document.body.style.overflow = "";
+            }, 5000);
+
+            form.reset(); // Limpia el formulario
+          },
+          (error) => {
+            console.log('FAILED...', error);
+          },
+        );
+      });
+      // Cierre manual del popup
+      closeBtn.addEventListener("click", () => {
+        popAlert.classList.remove("active");
+        popAlert.style.display = "none";
+        document.body.style.overflow = "";
+      });
+    });
+  </script>
+  <!-- Seasonal effects (0 = off, 1 = Halloween, 2 = Christmas): see effects.js -->
+  <script src="effects.js" defer></script>
+
+</head>
+
+<body class="palette_four">
+  <script>
+    // Anti-FOUC: copia el tema al body antes del primer paint (body.dark-mode)
+    if (document.documentElement.classList.contains("dark-mode")) {
+      document.body.classList.add("dark-mode");
+    }
+  </script>
+  <div id="scroll"></div>
+  <div id="POPAlert">
+    <p class="english">Sent into space... 🚀</p>
+    <p class="spanish">Enviado al espacio... 🚀</p>
+    <div id="POPAlertClosed">
+      <span class="english">Closed window</span>
+      <span class="spanish">Cerrar ventana</span>
+    </div>
+  </div>
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+      <header>
+        <!--Menu Desktop-->
+        <div class="Nav-Container HomeGnavDesktop ">
+          <div class="Nav-Component backdrop palette_four">
+            <nav class="Nav-PrimaryH">
+              <ul>
+                <li>
+                  <a href="index.html" class="audioclick">
+                    <i class="fa-solid fa-house"></i>
+                    <span class="menu-spanish">Inicio</span>
+                    <span class="menu-english">Home</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="services.html" class="audioclick">
+                    <i class="fa-solid fa-user-gear"></i>
+                    <span class="menu-spanish">Servicios</span>
+                    <span class="menu-english">Services</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="gallery.html" class="audioclick">
+                    <i class="fa-solid fa-images"></i>
+                    <span class="menu-spanish">Galería</span>
+                    <span class="menu-english">Gallery</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="contact.html" class="audioclick">
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                    <span class="menu-spanish">Contacto</span>
+                    <span class="menu-english">Contact</span>
+                  </a>
+                </li>
+              </ul>
+            </nav>
+            <div class="menu-banner">
+              <img src="src/mega_v4_notCX.webp" alt="MEGA CX Logo">
+              <span>MEGA CX STUDIOS</span>
+            </div>
+          </div>
+        </div>
+
+        <!--Menu Mobile-->
+        <div role="navigation" class="menuMobile">
+          <!-- Contenedor superior fijo -->
+          <div class="header-mobile palette_four">
+            <div class="menu-banner">
+              <img src="src/mega_v4_notCX.webp" alt="MEGA CX Logo">
+              <span>MEGA CX STUDIOS</span>
+            </div>
+
+            <!-- Botón hamburguesa -->
+            <button id="menuToggle" class="hamburger-btn buzz audioclick">
+              <span class="line top"></span>
+              <span class="line middle"></span>
+              <span class="line bottom"></span>
+            </button>
+          </div>
+          <!-- Menú móvil -->
+          <nav id="mobileMenu" class="mobile-menu palette_four">
+            <div class="menu-content">
+              <ul id="menuMobile">
+                <li>
+                  <a href="index.html" class="spanish buzz audioclick">
+                    <i class="fa-solid fa-house"></i>
+                    Inicio</a>
+                  <a href="index.html" class="english buzz audioclick">
+                    <i class="fa-solid fa-house"></i>
+                    Home
+                  </a>
+                </li>
+                <li>
+                  <a href="services.html" class="spanish buzz audioclick">
+                    <i class="fa-solid fa-user-gear"></i>
+                    Servicios</a>
+                  <a href="services.html" class="english buzz audioclick">
+                    <i class="fa-solid fa-user-gear"></i>
+                    Services</a>
+                </li>
+                <li>
+                  <a href="gallery.html" class="spanish buzz audioclick">
+                    <i class="fa-solid fa-images"></i>
+                    Galería</a>
+                  <a href="gallery.html" class="english buzz audioclick">
+                    <i class="fa-solid fa-images"></i>
+                    Gallery</a>
+                </li>
+                <li>
+                  <a href="contact.html" class="spanish buzz audioclick">
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                    Contacto</a>
+                  <a href="contact.html" class="english buzz audioclick">
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                    Contact</a>
+                </li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+      </header>
+
+      <!--SECTION-->
+      <h1 class="MainH1">
+        <span class="spanish">ESCRIBEME UN MENSAJE</span>
+        <span class="english">WRITE ME A MESSAGE</span>
+      </h1>
+
+
+
+      <!--Formulario inicio-->
+      <div>
+        <form id="contact-form">
+          <div class="formShapes">
+            <div id="infoForm-eng">
+              <strong class="english">
+                <p>Fill the form, Please.</p>
+              </strong>
+              <strong class="spanish">
+                <p>Rellena el formulario</p>
+              </strong>
+              <br>
+              <p class="english">
+                If you need any service, please fill out the form with your message and information, I will contact you.
+                <b>(Services in Chinavita-Boyacá)</b>
+              </p>
+              <p class="spanish">
+                Si necesitas algún servicio por favor rellena el formulario con tu mensaje y datos, me pondré en
+                contacto
+                contigo.
+                <b>(Servicios en Chinavita-Boyacá)</b>
+              </p>
+            </div>
+
+            <input class="formNameMail audioclick" type="text" name="FullName" enterkeyhint="next" autocomplete="name"
+              placeholder="" data-placeholder-es="Nombre completo" data-placeholder-en="Full name" required />
+            <input class="formNameMail audioclick" type="email" name="E-Mail" enterkeyhint="next" autocomplete="email"
+              placeholder="" data-placeholder-es="Correo" data-placeholder-en="Email" required />
+
+            <div class="custom-select-wrapper">
+              <select id="formSelect-eng" class="custom-select" title="Categoria" name="Category" required>
+                <option value="" selected disabled hidden>Select a category</option>
+                <option value="3D modeling">3D Modeling</option>
+                <option value="Design">Design</option>
+                <option value="Video">Video</option>
+                <option value="Photography">Photography</option>
+                <option value="Software">Software</option>
+                <option value="Utilities">Utilities</option>
+              </select>
+              <div class="custom-select-container">
+                <div class="custom-select-trigger">
+                  <span>Select a category</span>
+                  <div class="arrow"></div>
+                </div>
+                <div class="custom-options">
+                  <div class="custom-option" data-value="3D modeling" data-text-es="Modelado 3D"
+                    data-text-en="3D Modeling">Modelado 3D</div>
+                  <div class="custom-option" data-value="Design" data-text-es="Diseño" data-text-en="Design">Diseño
+                  </div>
+                  <div class="custom-option" data-value="Video" data-text-es="Video" data-text-en="Video">Video</div>
+                  <div class="custom-option" data-value="Photography" data-text-es="Fotografía"
+                    data-text-en="Photography">Fotografía</div>
+                  <div class="custom-option" data-value="Software" data-text-es="Software" data-text-en="Software">
+                    Software</div>
+                  <div class="custom-option" data-value="Utilities" data-text-es="Utilidades" data-text-en="Utilities">
+                    Utilidades</div>
+                </div>
+              </div>
+            </div>
+
+            <textarea placeholder="" data-placeholder-es="Escriba su solicitud..."
+              data-placeholder-en="Write your request..." id="formText-eng" class="audioclick" name="Message"
+              enterkeyhint="done" cols="40" rows="15" value="Message" required></textarea>
+
+            <div class="BTsub_resMobile">
+              <a><input id="form-enviar-engM" class="audioclick buzz" value="Send Message"
+                  data-value-es="Enviar Mensaje" data-value-en="Send Message" type="submit" /></a>
+              <input id="form-reset-engM" class="audioclick" value="Delete" data-value-es="Borrar"
+                data-value-en="Delete" type="reset" />
+            </div>
+          </div>
+
+          <div class="shortcuts">
+
+            <div class="iconSSS">
+              <div class="hover">
+                <a href="https://megacx.artstation.com/" target="_blank" rel="noopener" class="audioclick"
+                  title="ArtStation"><i class="fa-brands fa-artstation"></i></a>
+
+                <a href="https://megacx.artstation.com/" target="_blank" rel="noopener"
+                  class="audioclick">ArtStation</a>
+              </div>
+
+
+              <div class="hover">
+                <a href="https://dribbble.com/MegaCX/shots" target="_blank" rel="noopener" class="audioclick"
+                  title="dribble"><i class="fa-brands fa-dribbble"></i></a>
+                <a href="https://dribbble.com/MegaCX/shots" target="_blank" rel="noopener"
+                  class="audioclick">dribbble</a>
+              </div>
+
+
+              <div class="hover">
+                <a href="https://www.deviantart.com/juanhda" target="_blank" rel="noopener" class="audioclick"
+                  title="DevianART"><i class="fa-brands fa-deviantart"></i></a>
+
+                <a href="https://www.deviantart.com/juanhda" target="_blank" rel="noopener"
+                  class="audioclick">DeviantArt</a>
+              </div>
+
+
+              <div class="hover">
+                <a href="https://www.behance.net/mega_cx" target="_blank" rel="noopener" class="audioclick"
+                  title="Behance"><i class="fa-brands fa-behance"></i></a>
+
+                <a href="https://www.behance.net/mega_cx" target="_blank" rel="noopener" class="audioclick">Behance</a>
+              </div>
+
+              <div class="hover">
+                <a href="https://www.linkedin.com/in/juan-david-tovar-munoz-3d/" target="_blank" rel="noopener"
+                  class="audioclick" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+
+                <a href="https://www.linkedin.com/in/juan-david-tovar-munoz-3d/" target="_blank" rel="noopener"
+                  class="audioclick">LinkedIn</a>
+              </div>
+              <!---->
+              <div class="hover">
+                <a href="https://www.instagram.com/mega.cx" target="_blank" rel="noopener" class="audioclick"
+                  title="X or Twitter"><i class="fa-brands fa-instagram"></i></a>
+
+                <a href="https://www.instagram.com/mega.cx" target="_blank" rel="noopener"
+                  class="audioclick">Instagram</a>
+              </div>
+            </div>
+            <div class="BTsub_resDesktop">
+              <div>
+                <i class="fa-solid fa-envelope-open-text"></i>
+                <a><input id="form-enviar-eng" class="audioclick" value="" type="submit" /></a>
+              </div>
+              <br>
+              <br>
+              <div>
+                <i class="fa-solid fa-eraser"></i>
+                <input id="form-reset-eng" class="audioclick" value="" type="reset" />
+              </div>
+            </div>
+
+          </div>
+        </form>
+      </div>
+      <!--Formulario fin-->
+      <canvas id="DOC"></canvas>
+      <!--footer-->
+      <footer>
+        <div id="footerCont">
+          <div id="footerbtn">
+            <label class="switch">
+              <input id="myButton" class="audioclick" onclick="myFunction()" type="checkbox" title="theme" checked />
+              <span class="sliderSwitch lightfour buzz"></span>
+            </label>
+            <div id="language-switch-button"></div>
+          </div>
+          <br /><br />
+          <p class="spanish">Todos los derechos reservados ©2026 [MMXXVI]</p>
+          <p class="english">All rights reserved ©2026 [MMXXVI]</p>
+          <br />
+          <p class="spanish">Creado por JUANHDA CX.</p>
+          <p class="english">Created by JUANHDA CX.</p>
+          <br />
+          <p class="spanish">Versión 3.6</p>
+          <p class="english">Version 1.0</p>
+          <br />
+          <p><a href="mailto:juan153v0@outlook.com" class="audioclick palette_one">Juan153v0@outlook.com</a></p>
+          <p></p>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+
+  <button id="Fbutton" class="audioclick" type="button" title="btn"><img alt="arrowup" id="arrowup"
+      src="icons/arrow_to_up.svg" /></button>
+
+  <div class="cursor-circle"></div>
+  <div class="loader"></div>
+
+</body>
+
+
+
+</html>
