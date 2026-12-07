@@ -47,3 +47,13 @@ At the start of every session, check whether the site's local server is already 
 ## Git and GitHub
 
 - Always push with the `JUANHDA-CX` GitHub account, the repository owner. Before any push, confirm it is active with `gh auth switch --user JUANHDA-CX`; other configured accounts do not have write access to this repository.
+- Author and commit every change as `JUANHDA MCX <31494071+JUANHDA-CX@users.noreply.github.com>`.
+- **Never use `ggcxproject`**: not as commit author, not as committer, and never as push credentials. That account belongs to a different project, and it must not appear anywhere in this repository's history.
+- This machine's global Git identity is `ggcxproject`, so set the identity locally in every clone before committing:
+
+  ```bash
+  git config user.name "JUANHDA MCX"
+  git config user.email "31494071+JUANHDA-CX@users.noreply.github.com"
+  ```
+
+- Verify before pushing: `git log -1 --format='%an <%ae>'` must print `JUANHDA MCX`.
