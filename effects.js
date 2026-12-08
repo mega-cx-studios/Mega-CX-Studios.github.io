@@ -4,7 +4,7 @@
 //   1 = Halloween (bat swarm)
 //   2 = Christmas (snowfall)
 (function () {
-  const SEASONAL_EFFECT = 0;
+  const SEASONAL_EFFECT = 2;
 
   const EFFECT_SCRIPTS = {
     1: "batSwarm.js",
