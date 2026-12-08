@@ -16,7 +16,7 @@
 
   // The effect scripts guard on their own canvas id, so a second load is a no-op.
   const script = document.createElement("script");
-  script.src = source;
+  script.src = source + "?v=1.1";
   script.defer = true;
   document.head.appendChild(script);
 })();
