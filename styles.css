@@ -2040,10 +2040,6 @@ body.dark-mode .gallery-tags__pill[aria-pressed="true"] {
   opacity: 0.6;
 }
 
-.legal-page .legal-lang + .legal-lang {
-  margin-top: 4rem;
-}
-
 .legal-page .legal-back {
   margin-top: 4rem;
   font-size: 0.9rem;
