@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Mega CX Studios</title>
+    <link>https://mega-cx-studios.github.io/</link>
+    <description>3D modeling, rendering, architectural visualization and 360 VR tours.</description>
+    <language>es</language>
+    <lastBuildDate>Mon, 07 Dec 2026 23:43:12 -0500</lastBuildDate>
+    <atom:link href="https://mega-cx-studios.github.io/mrss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mega CX Studios - Inicio</title>
+      <link>https://mega-cx-studios.github.io/</link>
+      <guid isPermaLink="true">https://mega-cx-studios.github.io/</guid>
+      <description>Servicios 3D de modelado, render, visualizacion arquitectonica y tours 360 VR.</description>
+      <media:group>
+        <media:title>Mega CX Studios - Inicio</media:title>
+        <media:description>Servicios 3D de modelado, render, visualizacion arquitectonica y tours 360 VR.</media:description>
+        <media:thumbnail url="https://mega-cx-studios.github.io/screenshots/home-light.png" width="1342" height="758" />
+      </media:group>
+    </item>
+    <item>
+      <title>Mega CX Studios - Servicios</title>
+      <link>https://mega-cx-studios.github.io/services.html</link>
+      <guid isPermaLink="true">https://mega-cx-studios.github.io/services.html</guid>
+      <description>Modelado 3D, diseno grafico, edicion de video y fotografia, desarrollo web.</description>
+      <media:group>
+        <media:title>Mega CX Studios - Servicios</media:title>
+        <media:description>Modelado 3D, diseno grafico, edicion de video y fotografia, desarrollo web.</media:description>
+        <media:thumbnail url="https://mega-cx-studios.github.io/screenshots/home-light.png" width="1342" height="758" />
+      </media:group>
+    </item>
+    <item>
+      <title>Mega CX Studios - Galeria</title>
+      <link>https://mega-cx-studios.github.io/gallery.html</link>
+      <guid isPermaLink="true">https://mega-cx-studios.github.io/gallery.html</guid>
+      <description>Portafolio de proyectos 3D: productos, arquitectura y assets para videojuegos.</description>
+      <media:group>
+        <media:title>Mega CX Studios - Galeria</media:title>
+        <media:description>Portafolio de proyectos 3D: productos, arquitectura y assets para videojuegos.</media:description>
+        <media:thumbnail url="https://mega-cx-studios.github.io/screenshots/home-light.png" width="1342" height="758" />
+      </media:group>
+    </item>
+    <item>
+      <title>Mega CX Studios - Contacto</title>
+      <link>https://mega-cx-studios.github.io/contact.html</link>
+      <guid isPermaLink="true">https://mega-cx-studios.github.io/contact.html</guid>
+      <description>Formulario de contacto y detalles para contratar un servicio.</description>
+      <media:group>
+        <media:title>Mega CX Studios - Contacto</media:title>
+        <media:description>Formulario de contacto y detalles para contratar un servicio.</media:description>
+        <media:thumbnail url="https://mega-cx-studios.github.io/screenshots/home-light.png" width="1342" height="758" />
+      </media:group>
+    </item>
+  </channel>
+</rss>

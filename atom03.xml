@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed version="0.3" xmlns="http://purl.org/atom/ns#">
+  <title>Mega CX Studios</title>
+  <tagline>3D modeling, rendering, architectural visualization and 360 VR tours.</tagline>
+  <link rel="alternate" type="text/html" href="https://mega-cx-studios.github.io/" />
+  <id>https://mega-cx-studios.github.io/</id>
+  <modified>2026-12-07T23:43:12-05:00</modified>
+  <author>
+    <name>Mega CX Studios</name>
+    <url>https://mega-cx-studios.github.io/</url>
+  </author>
+  <entry>
+    <title>Mega CX Studios - Inicio</title>
+    <link rel="alternate" type="text/html" href="https://mega-cx-studios.github.io/" />
+    <id>https://mega-cx-studios.github.io/</id>
+    <modified>2026-12-07T23:43:12-05:00</modified>
+    <issued>2026-12-07T23:43:12-05:00</issued>
+    <summary>Servicios 3D de modelado, render, visualizacion arquitectonica y tours 360 VR.</summary>
+  </entry>
+  <entry>
+    <title>Mega CX Studios - Servicios</title>
+    <link rel="alternate" type="text/html" href="https://mega-cx-studios.github.io/services.html" />
+    <id>https://mega-cx-studios.github.io/services.html</id>
+    <modified>2026-12-07T23:43:12-05:00</modified>
+    <issued>2026-12-07T23:43:12-05:00</issued>
+    <summary>Modelado 3D, diseno grafico, edicion de video y fotografia, desarrollo web.</summary>
+  </entry>
+  <entry>
+    <title>Mega CX Studios - Galeria</title>
+    <link rel="alternate" type="text/html" href="https://mega-cx-studios.github.io/gallery.html" />
+    <id>https://mega-cx-studios.github.io/gallery.html</id>
+    <modified>2026-12-07T23:43:12-05:00</modified>
+    <issued>2026-12-07T23:43:12-05:00</issued>
+    <summary>Portafolio de proyectos 3D: productos, arquitectura y assets para videojuegos.</summary>
+  </entry>
+  <entry>
+    <title>Mega CX Studios - Contacto</title>
+    <link rel="alternate" type="text/html" href="https://mega-cx-studios.github.io/contact.html" />
+    <id>https://mega-cx-studios.github.io/contact.html</id>
+    <modified>2026-12-07T23:43:12-05:00</modified>
+    <issued>2026-12-07T23:43:12-05:00</issued>
+    <summary>Formulario de contacto y detalles para contratar un servicio.</summary>
+  </entry>
+</feed>
