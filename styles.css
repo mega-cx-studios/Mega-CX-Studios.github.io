@@ -1995,3 +1995,56 @@ body.dark-mode .gallery-tags__pill[aria-pressed="true"] {
   height: 100%;
   pointer-events: none;
 }
+
+/*LEGAL PAGES (privacy policy and terms)*/
+.legal-page {
+  width: min(780px, 100% - 4rem);
+  margin: 0 auto;
+  padding: 4rem 0 6rem;
+  line-height: 1.7;
+}
+
+.legal-page h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.legal-page .legal-updated {
+  font-size: 0.9rem;
+  opacity: 0.75;
+  margin-bottom: 2.5rem;
+}
+
+.legal-page h2 {
+  font-size: 1.15rem;
+  margin: 2.25rem 0 0.6rem;
+}
+
+.legal-page p,
+.legal-page li {
+  margin-bottom: 0.85rem;
+}
+
+.legal-page ul {
+  padding-left: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.legal-page a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.legal-page a:hover {
+  opacity: 0.6;
+}
+
+.legal-page .legal-lang + .legal-lang {
+  margin-top: 4rem;
+}
+
+.legal-page .legal-back {
+  margin-top: 4rem;
+  font-size: 0.9rem;
+}
