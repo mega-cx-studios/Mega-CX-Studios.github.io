@@ -391,7 +391,13 @@
 }
 
 .dark-mode .tittle-one {
-  background-image: linear-gradient(270deg, #b90f10, #4b1eff);
+  background-image: linear-gradient(270deg, #b90f10, hsl(300, 100%, 56%));
+  -webkit-text-stroke: 0px #fff;
+}
+
+.dark-mode .tittle-one-glow {
+  filter:
+    drop-shadow(0 0 4px #ffffff80) drop-shadow(0 0 8px #ffffff60) drop-shadow(0 0 16px #ffffff40) drop-shadow(0 0 32px #ffffff20);
 }
 
 .tittle-one {
