@@ -17,7 +17,21 @@
     maxSize: 26,
     minOpacity: 0.2,
     maxOpacity: 0.8,
-    zIndex: 9999,
+    // Stacking: the snow is an overlay above the page content, so it also falls in
+    // front of the gallery grid images. #smooth-content carries a GSAP ScrollSmoother
+    // transform and is therefore a stacking context that contains both the desktop
+    // nav and the mobile chrome (menu 1000, header 1001, button 1002), so those
+    // values do not compete at root level and this one also paints over the top bar
+    // and the mobile menu. Only the overlays listed below stay above it.
+    zIndex: 1,
+    // Gallery viewer (gallery.css): only while it is open the snow rises to the
+    // gap between the blurred backdrop (3) and the viewer content (5/6/10), so
+    // the flakes stay crisp over the blur and behind the panel and controls.
+    viewerZIndex: 4,
+    // Services modals (services.css): the shared blur layer sits at 6 and the
+    // modal panel at 8, so this same gap keeps the flakes crisp over the blur
+    // and behind the panel only while a modal is open.
+    modalZIndex: 7,
   };
 
   let canvas, ctx, cssWidth, cssHeight;
@@ -201,6 +215,57 @@
     }
   }
 
+  function setZIndex(value) {
+    if (canvas) canvas.style.zIndex = value;
+  }
+
+  // Superposiciones que suben la nieve: el visor de la galería (4) y los modales
+  // de servicios (7). Cada una se registra una sola vez y el z-index se
+  // recalcula desde config.zIndex, así abrir y cerrar en cualquier orden deja la
+  // nieve en su valor base al final. El cambio es idempotente: repetir un aviso
+  // no altera el resultado.
+  const raisedLayers = new Map();
+
+  function syncZIndex() {
+    let value = config.zIndex;
+    raisedLayers.forEach(function (layerZIndex) {
+      if (layerZIndex > value) value = layerZIndex;
+    });
+    setZIndex(value);
+  }
+
+  function raiseSnow(layer, value) {
+    raisedLayers.set(layer, value);
+    syncZIndex();
+  }
+
+  function lowerSnow(layer) {
+    if (raisedLayers.delete(layer)) syncZIndex();
+  }
+
+  // El visor de la galería avisa al abrir y al cerrar; en el resto del sitio no
+  // se dispara y la nieve sigue en su valor base (1). Como todas las rutas de cierre del visor
+  // pasan por el mismo botón que dispara viewerClose, aquí queda cubierto
+  // cualquier cierre (botón, Escape o clic en el fondo desenfocado).
+  function onViewerOpen() {
+    raiseSnow("viewer", config.viewerZIndex);
+  }
+
+  function onViewerClose() {
+    lowerSnow("viewer");
+  }
+
+  // Los modales de servicios avisan igual (main.js observa el display de los
+  // seis), así que el aviso cubre ×, clic en el fondo, Escape y cualquier JS que
+  // oculte un modal: el estado se deriva del DOM, no de la ruta de cierre.
+  function onModalOpen() {
+    raiseSnow("services-modal", config.modalZIndex);
+  }
+
+  function onModalClose() {
+    lowerSnow("services-modal");
+  }
+
   // --- Inicialización ---
   async function init() {
     createCanvas();
@@ -231,6 +296,14 @@
     // Listeners
     window.addEventListener("resize", onResize, { passive: true });
     document.addEventListener("visibilitychange", onVisibilityChange, {
+      passive: true,
+    });
+    document.addEventListener("viewerOpen", onViewerOpen, { passive: true });
+    document.addEventListener("viewerClose", onViewerClose, { passive: true });
+    document.addEventListener("servicesModalOpen", onModalOpen, {
+      passive: true,
+    });
+    document.addEventListener("servicesModalClose", onModalClose, {
       passive: true,
     });
 

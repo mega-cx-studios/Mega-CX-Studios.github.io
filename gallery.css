@@ -71,6 +71,9 @@ body.palette_three {
   -webkit-backdrop-filter: blur(15px);
   backdrop-filter: blur(15px);
   /* Añade el efecto de desenfoque */
+  /* Cascada del visor: fondo desenfocado 3 < nieve (4, snowflake.js) <
+     panel 5 < marco y controles 6 < miniaturas 10. El hueco en 4 deja que los
+     copos queden nítidos sobre el blur y detrás de todo el contenido. */
   z-index: 3;
   animation: backgroundGallery 2s ease-in-out forwards;
 }
@@ -85,7 +88,7 @@ body.palette_three {
   transform: translate(-50%, -50%);
   display: flex;
   overflow: hidden;
-  z-index: 4;
+  z-index: 6;
   background-color: rgb(0, 0, 0);
   border: solid 0.25rem var(--palette_text_white);
 }
@@ -113,7 +116,7 @@ body.palette_three {
   left: 50%;
   transform: translate(-50%, -50%);
   transform-origin: center;
-  z-index: 3;
+  z-index: 5;
 }
 
 @media only screen and (min-width: 3001px) {
@@ -149,7 +152,7 @@ body.palette_three {
   position: fixed;
   align-items: center;
   justify-content: space-between;
-  z-index: 4;
+  z-index: 6;
 }
 
 @media only screen and (min-width: 3001px) {

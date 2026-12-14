@@ -975,3 +975,45 @@ document.addEventListener("DOMContentLoaded", () => {
       );
     });
 })();
+
+// Modales de servicios: capa compartida de dim + blur y aviso para la nieve.
+// La cascada vive en services.css (contenido de la página < blur 6 < nieve 7 <
+// panel 8). El controlador de apertura, cierre, Escape y carga diferida sigue en
+// services.html y no cambia: acá solo se deriva el estado del DOM, así que queda
+// cubierta cualquier ruta de cierre (×, clic en el fondo, Escape o JS que oculte
+// un modal) sin duplicar la lógica de cierre.
+document.addEventListener("DOMContentLoaded", function () {
+  const modals = document.querySelectorAll(".w3-modal");
+  const blurLayer = document.getElementById("services-modal-blur");
+  if (!modals.length || !blurLayer) return;
+
+  let open = false;
+
+  function syncModalLayers() {
+    let openCount = 0;
+    modals.forEach(function (modal) {
+      if (getComputedStyle(modal).display !== "none") openCount += 1;
+    });
+
+    blurLayer.classList.toggle("is-open", openCount > 0);
+
+    // Solo el cambio de estado avisa a la nieve; repetir el mismo estado es
+    // inofensivo pero innecesario.
+    const isOpen = openCount > 0;
+    if (isOpen === open) return;
+    open = isOpen;
+    document.dispatchEvent(
+      new CustomEvent(isOpen ? "servicesModalOpen" : "servicesModalClose")
+    );
+  }
+
+  const observer = new MutationObserver(syncModalLayers);
+  modals.forEach(function (modal) {
+    observer.observe(modal, {
+      attributes: true,
+      attributeFilter: ["style", "class"],
+    });
+  });
+
+  syncModalLayers();
+});

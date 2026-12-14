@@ -438,18 +438,42 @@ h2.box-tittle {
   filter: brightness(150%);
 }
 
-.w3-modal {
-  z-index: 7;
+/* Cascada de los modales de servicios, explícita:
+   contenido de la página < capa de blur 6 < nieve 7 (snowflake.js, solo
+   mientras hay un modal abierto) < .w3-modal 8, con el panel dentro. La nieve
+   queda nítida sobre el blur y detrás del panel, igual que el visor de la
+   galería (gallery.css).
+   El blur es una sola capa compartida por los seis modales (main.js la abre y
+   la cierra); por eso .w3-modal ya no pinta el fondo: solo centra el panel. */
+.services-modal-blur {
   display: none;
   position: fixed;
   left: 0;
   top: 0;
   width: 100%;
   height: 100%;
+  z-index: 6;
+  pointer-events: none;
   background-color: rgba(0, 0, 0, 0.5);
   -webkit-backdrop-filter: blur(15px);
   backdrop-filter: blur(15px);
+}
+
+/* El cambio de display reinicia la animación en cada apertura, como antes con
+   .w3-modal, así que el dim sigue entrando desde negro en 2s. */
+.services-modal-blur.is-open {
+  display: block;
   animation: backgroundModal 2s ease-in-out forwards;
+}
+
+.w3-modal {
+  z-index: 8;
+  display: none;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
   align-items: center;
   justify-content: center;
 }
